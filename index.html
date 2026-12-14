@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>서울시 노인복지 채용공고 알림</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif; background: #f8fafc; color: #1e293b; margin: 0; padding: 20px; }
+    .container { max-width: 1150px; margin: 0 auto; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-bottom: 16px; gap: 10px; }
+    h1 { font-size: 1.35rem; margin: 0; }
+    .meta { font-size: 0.85rem; color: #64748b; }
+    .controls { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; align-items: center; }
+    input[type="text"], select { padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.9rem; background: #fff; }
+    .center-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 12px; padding: 14px 18px; }
+    .center-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px; margin-bottom: 10px; gap: 8px; }
+    .center-title { font-weight: 700; font-size: 1.02rem; }
+    .center-info { font-size: 0.85rem; color: #64748b; }
+    .center-info a { color: #1d4ed8; text-decoration: none; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #f1f5f9; }
+    th { color: #64748b; font-size: 0.8rem; }
+    tr.strike td, tr.strike a { text-decoration: line-through; color: #94a3b8; }
+    .cat-main { background: #dbeafe; color: #1e40af; padding: 2px 6px; border-radius: 4px; font-size: 0.75rem; font-weight: 600; }
+    .cat-etc { background: #f1f5f9; color: #475569; padding: 2px 6px; border-radius: 4px; font-size: 0.75rem; font-weight: 600; }
+    .badge-exp { background: #fee2e2; color: #b91c1c; padding: 2px 6px; border-radius: 4px; font-size: 0.75rem; margin-left: 6px; }
+    .empty { font-size: 0.85rem; color: #94a3b8; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>📋 서울시 노인복지관·센터 채용공고 알림</h1>
+    <div class="meta" id="updatedAt">불러오는 중...</div>
+  </header>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="기관명, 구 이름(예: 성북구), 공고명 검색..." />
+    <select id="categoryFilter">
+      <option value="ALL">전체 직종 (생활지원사 + 기타)</option>
+      <option value="생활지원사">생활지원사만 보기</option>
+      <option value="기타">기타 직종만 보기</option>
+    </select>
+    <label style="font-size:0.9rem;display:flex;align-items:center;gap:5px;">
+      <input type="checkbox" id="onlyActiveCenters" checked /> 공고가 있는 기관만 보기
+    </label>
+  </div>
+
+  <div id="listContainer"></div>
+</div>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+  import { getDatabase, ref, onValue, set } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+
+  // ★ 아래 firebaseConfig 부분을 Step 2-3에서 복사한 본인 값으로 교체하세요!
+  const firebaseConfig = {
+  apiKey: "AIzaSyDLLgA8JKslBFKvlqaR_0LmdZdLR6K2JPk",
+  authDomain: "welfare-jobs.firebaseapp.com",
+  databaseURL: "https://welfare-jobs-default-rtdb.firebaseio.com",
+  projectId: "welfare-jobs",
+  storageBucket: "welfare-jobs.firebasestorage.app",
+  messagingSenderId: "79537660275",
+  appId: "1:79537660275:web:43d1dc01c7e413b203a506"
+  };
+
+  let db = null;
+  let checkedMap = {};
+  try {
+    const app = initializeApp(firebaseConfig);
+    db = getDatabase(app);
+    onValue(ref(db, "checked_jobs"), (snapshot) => {
+      checkedMap = snapshot.val() || {};
+      render();
+    });
+  } catch (e) {
+    checkedMap = JSON.parse(localStorage.getItem("checked_jobs_fallback") || "{}");
+  }
+
+  function urlToKey(url) {
+    return btoa(unescape(encodeURIComponent(url))).replace(/[.#$\[\]/]/g, "_");
+  }
+
+  window.toggleCheck = function(encodedUrl, isChecked) {
+    const key = urlToKey(decodeURIComponent(encodedUrl));
+    if (isChecked) checkedMap[key] = true;
+    else delete checkedMap[key];
+
+    if (db) {
+      set(ref(db, "checked_jobs/" + key), isChecked ? true : null);
+    } else {
+      localStorage.setItem("checked_jobs_fallback", JSON.stringify(checkedMap));
+    }
+    render();
+  };
+
+  function getTodayKST() {
+    const kst = new Date(Date.now() + 9 * 60 * 60 * 1000);
+    return kst.toISOString().slice(0, 10);
+  }
+
+  function isPassed(dateStr) {
+    return dateStr && getTodayKST() > dateStr;
+  }
+
+  let globalData = null;
+
+  function render() {
+    if (!globalData) return;
+    const container = document.getElementById("listContainer");
+    const kw = document.getElementById("searchInput").value.trim().toLowerCase();
+    const cat = document.getElementById("categoryFilter").value;
+    const onlyActive = document.getElementById("onlyActiveCenters").checked;
+
+    document.getElementById("updatedAt").textContent = `최근 수집: ${globalData.updated_at || "-"}`;
+    container.innerHTML = "";
+
+    Object.values(globalData.centers || {}).forEach(center => {
+      const jobs = (center.jobs || []).filter(j => {
+        if (isPassed(j.join_date)) return false;
+        if (cat !== "ALL" && j.category !== cat) return false;
+        return true;
+      });
+
+      const matchCenter = center.name.toLowerCase().includes(kw) || center.address.toLowerCase().includes(kw);
+      const filteredJobs = matchCenter ? jobs : jobs.filter(j => j.title.toLowerCase().includes(kw));
+
+      if (onlyActive && filteredJobs.length === 0) return;
+      if (kw && !matchCenter && filteredJobs.length === 0) return;
+
+      const card = document.createElement("div");
+      card.className = "center-card";
+      const linkHtml = center.homepage ? `<a href="${center.homepage}" target="_blank">홈페이지 ↗</a>` : `홈페이지 미등록`;
+      let html = `
+        <div class="center-header">
+          <span class="center-title">${center.name}</span>
+          <span class="center-info">${center.address} | ${linkHtml}</span>
+        </div>
+      `;
+
+      if (filteredJobs.length === 0) {
+        html += `<div class="empty">등록된 채용공고가 없습니다.</div>`;
+      } else {
+        let rows = "";
+        filteredJobs.forEach(j => {
+          const expired = isPassed(j.end_date);
+          const manual = !!checkedMap[urlToKey(j.url)];
+          const strike = expired || manual;
+          const catBadge = j.category === "생활지원사"
+            ? `<span class="cat-main">생활지원사</span>`
+            : `<span class="cat-etc">기타</span>`;
+
+          rows += `
+            <tr class="${strike ? "strike" : ""}">
+              <td style="width:28px;"><input type="checkbox" ${manual ? "checked" : ""} onchange="toggleCheck('${encodeURIComponent(j.url)}', this.checked)" /></td>
+              <td>${catBadge}</td>
+              <td><a href="${j.url}" target="_blank">${j.title}</a>${expired ? '<span class="badge-exp">마감</span>' : ''}</td>
+              <td>${j.start_date || "-"}</td>
+              <td>${j.end_date || "-"}</td>
+              <td>${j.doc_result_date || "-"}</td>
+              <td>${j.final_result_date || "-"}</td>
+              <td>${j.join_date || "-"}</td>
+            </tr>
+          `;
+        });
+        html += `<div style="overflow-x:auto;"><table><thead><tr>
+          <th>확인</th><th>분류</th><th>공고 제목</th><th>시작일</th><th>마감일</th><th>서류발표</th><th>최종발표</th><th>입사일</th>
+        </tr></thead><tbody>${rows}</tbody></table></div>`;
+      }
+      card.innerHTML = html;
+      container.appendChild(card);
+    });
+  }
+
+  document.getElementById("searchInput").addEventListener("input", render);
+  document.getElementById("categoryFilter").addEventListener("change", render);
+  document.getElementById("onlyActiveCenters").addEventListener("change", render);
+
+  fetch("data.json?t=" + Date.now())
+    .then(r => r.json())
+    .then(d => { globalData = d; render(); })
+    .catch(() => { document.getElementById("updatedAt").textContent = "수집 전입니다. Step 5에서 첫 실행을 진행해 주세요."; });
+</script>
+</body>
+</html>
