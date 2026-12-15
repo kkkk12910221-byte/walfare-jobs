@@ -1,4 +1,5 @@
-import os, json, smtplib, requests
+import os, json, time, smtplib, requests
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin
 from bs4 import BeautifulSoup
@@ -19,7 +20,9 @@ RECEIVER_EMAIL = os.environ.get("RECEIVER_EMAIL", GMAIL_USER)
 client = genai.Client(api_key=GEMINI_API_KEY) if GEMINI_API_KEY else None
 HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"}
 
-SEARCH_KEYWORDS = ["생활지원사", "채용", "요양보호사", "사회복지사", "간호조무사", "전담사회복지사", "돌봄", "구인"]
+# 실제 채용공고 제목에 주로 쓰이는 핵심 키워드만 선별 (불필요한 안내 메뉴 오탐 방지)
+SEARCH_KEYWORDS = ["생활지원사", "채용", "구인", "모집", "요양보호사", "사회복지사", "간호조무사", "전담사회복지사"]
+IGNORE_TITLE_WORDS = ["등급신청", "비용안내", "이용안내", "절차안내", "교육안내", "자원봉사", "후원", "입찰", "시설소개", "오시는길"]
 
 class JobInfo(BaseModel):
     is_relevant_job: bool
@@ -61,77 +64,98 @@ def analyze_post_with_ai(title, post_url):
         return empty
 
     try:
-        res = requests.get(post_url, headers=HEADERS, timeout=12)
+        res = requests.get(post_url, headers=HEADERS, timeout=8)
         res.encoding = res.apparent_encoding
         soup = BeautifulSoup(res.text, "html.parser")
         for tag in soup(["script", "style", "nav", "header", "footer"]):
             tag.decompose()
-        body_text = soup.get_text(separator="\n", strip=True)[:5000]
-
-        prompt = f"""
-        다음은 노인복지시설 홈페이지 게시글('{title}')의 본문과 이미지입니다.
-        1. is_relevant_job: 노인복지 관련 인력 채용(생활지원사, 요양보호사, 사회복지사, 간호조무사, 방문요양, 돌봄인력, 조리원, 운전원 등) 공고면 true, 단순 행사/입찰/교육/홍보글이면 false.
-        2. category: '생활지원사'(또는 전담사회복지사) 채용이면 "생활지원사", 그 외 요양보호사 등 유사·기타 직종 채용이면 "기타".
-        3. 아래 5개 일정을 'YYYY-MM-DD' 형식으로 추출하되, 본문이나 이미지에서 명확히 확인되지 않는 항목은 추측하지 말고 반드시 빈 문자열("")로 반환하세요. (연도 생략 시 {datetime.now(KST).year}년 적용)
-           - start_date: 채용공고 시작일
-           - end_date: 채용공고 마감일
-           - doc_result_date: 서류발표일
-           - final_result_date: 최종발표일
-           - join_date: 입사일(근무시작일)
-
-        [본문]
-        {body_text}
-        """
-        contents = [prompt]
-        img_count = 0
-        for img in soup.find_all("img"):
-            if img_count >= 2:
-                break
-            src = img.get("src")
-            if not src or any(s in src.lower() for s in ["icon", "logo", "btn", "blank", "common"]):
-                continue
-            try:
-                img_res = requests.get(urljoin(post_url, src), headers=HEADERS, timeout=8)
-                if img_res.status_code == 200 and len(img_res.content) > 15000:
-                    mime = img_res.headers.get("Content-Type", "image/jpeg").split(";")[0]
-                    if mime in ["image/jpeg", "image/png", "image/webp"]:
-                        contents.append(types.Part.from_bytes(data=img_res.content, mime_type=mime))
-                        img_count += 1
-            except Exception:
-                continue
-
-        response = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
-            contents=contents,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-                response_schema=JobInfo,
-                temperature=0.0,
-            ),
-        )
-        return json.loads(response.text)
-    except Exception as e:
-        print(f"[AI 분석 건너뜀] {post_url}: {e}")
+        body_text = soup.get_text(separator="\n", strip=True)[:4500]
+    except Exception:
         return empty
+
+    prompt = f"""
+    다음은 노인복지시설 홈페이지 게시글('{title}')의 본문과 이미지입니다.
+    1. is_relevant_job: 노인복지 관련 인력 채용(생활지원사, 요양보호사, 사회복지사, 간호조무사, 방문요양, 돌봄인력, 조리원, 운전원 등) 공고면 true, 단순 행사/입찰/교육/홍보/이용안내글이면 false.
+    2. category: '생활지원사'(또는 전담사회복지사) 채용이면 "생활지원사", 그 외 요양보호사 등 유사·기타 직종 채용이면 "기타".
+    3. 아래 5개 일정을 'YYYY-MM-DD' 형식으로 추출하되, 본문이나 이미지에서 명확히 확인되지 않는 항목은 추측하지 말고 반드시 빈 문자열("")로 반환하세요. (연도 생략 시 {datetime.now(KST).year}년 적용)
+       - start_date: 채용공고 시작일
+       - end_date: 채용공고 마감일
+       - doc_result_date: 서류발표일
+       - final_result_date: 최종발표일
+       - join_date: 입사일(근무시작일)
+
+    [본문]
+    {body_text}
+    """
+    contents = [prompt]
+    img_count = 0
+    for img in soup.find_all("img"):
+        if img_count >= 2:
+            break
+        src = img.get("src")
+        if not src or any(s in src.lower() for s in ["icon", "logo", "btn", "blank", "common"]):
+            continue
+        try:
+            img_res = requests.get(urljoin(post_url, src), headers=HEADERS, timeout=6)
+            if img_res.status_code == 200 and len(img_res.content) > 15000:
+                mime = img_res.headers.get("Content-Type", "image/jpeg").split(";")[0]
+                if mime in ["image/jpeg", "image/png", "image/webp"]:
+                    contents.append(types.Part.from_bytes(data=img_res.content, mime_type=mime))
+                    img_count += 1
+        except Exception:
+            continue
+
+    # 무료 티어 분당 15회 한도 준수 + 429/503 일시 오류 시 자동 대기 후 재시도
+    for attempt in range(3):
+        try:
+            time.sleep(4.5)  # 분당 최대 ~13회로 안전하게 속도 조절
+            response = client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=contents,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=JobInfo,
+                    temperature=0.0,
+                ),
+            )
+            return json.loads(response.text)
+        except Exception as e:
+            err_str = str(e)
+            if "429" in err_str:
+                print(f"⏳ 분당 호출 한도 대기 (45초 후 재시도): {title[:20]}...")
+                time.sleep(45)
+            elif "503" in err_str:
+                print(f"⏳ 구글 서버 일시 혼잡 대기 (15초 후 재시도): {title[:20]}...")
+                time.sleep(15)
+            else:
+                print(f"[AI 분석 건너뜀] {post_url}: {e}")
+                break
+
+    return empty
 
 def crawl_center(center):
     target_url = center.get("notice_url") or center.get("homepage")
     if not target_url or not target_url.startswith("http"):
-        return []
+        return center["name"], []
     found = []
     try:
-        res = requests.get(target_url, headers=HEADERS, timeout=10)
+        res = requests.get(target_url, headers=HEADERS, timeout=6)
         res.encoding = res.apparent_encoding
         soup = BeautifulSoup(res.text, "html.parser")
         for a in soup.find_all("a", href=True):
             title = a.get_text(" ", strip=True)
-            if len(title) >= 4 and any(kw in title for kw in SEARCH_KEYWORDS):
+            if len(title) < 5 or len(title) > 100:
+                continue
+            if any(bad in title.replace(" ", "") for bad in IGNORE_TITLE_WORDS):
+                continue
+            if any(kw in title for kw in SEARCH_KEYWORDS):
                 post_url = urljoin(target_url, a["href"])
-                if post_url.startswith("http"):
+                if post_url.startswith("http") and "/guide/" not in post_url:
                     found.append({"title": title, "url": post_url})
     except Exception:
         pass
-    return list({p["url"]: p for p in found}.values())
+    unique = list({p["url"]: p for p in found}.values())
+    return center["name"], unique
 
 def send_email(new_items):
     if not (GMAIL_USER and GMAIL_APP_PASSWORD and new_items):
@@ -185,6 +209,19 @@ def main():
     saved_centers = existing.get("centers", {})
     new_notifications = []
 
+    crawled_map = {}
+    active_centers = [c for c in centers if (c.get("notice_url") or c.get("homepage") or "").startswith("http")]
+    print(f"🚀 총 {len(active_centers)}개 홈페이지 병렬 수집 시작...")
+
+    with ThreadPoolExecutor(max_workers=15) as executor:
+        futures = {executor.submit(crawl_center, c): c for c in active_centers}
+        for future in as_completed(futures):
+            c_name, posts = future.result()
+            crawled_map[c_name] = posts
+
+    total_candidates = sum(len(v) for v in crawled_map.values())
+    print(f"🔍 홈페이지 스캔 완료! 후보 게시글 {total_candidates}건 AI 분석 시작...")
+
     for center in centers:
         c_name = center["name"]
         if c_name not in saved_centers:
@@ -207,7 +244,7 @@ def main():
             valid_jobs.append(job)
             existing_urls.add(job["url"])
 
-        for post in crawl_center(center):
+        for post in crawled_map.get(c_name, []):
             if post["url"] in existing_urls:
                 continue
             info = analyze_post_with_ai(post["title"], post["url"])
@@ -236,6 +273,7 @@ def main():
         "updated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M:%S KST"),
         "centers": saved_centers
     })
+    print(f"💾 data.json 저장 완료 (신규 공고 {len(new_notifications)}건)")
     send_email(new_notifications)
 
 if __name__ == "__main__":

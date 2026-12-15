@@ -31,7 +31,7 @@
     "name": "A+ 실버웨이 성북데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.silverway.co.kr/",
-    "notice_url": "https://www.silverway.co.kr/",
+    "notice_url": "https://www.silverway.co.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 성북구"
   },
   {
@@ -79,8 +79,8 @@
   {
     "name": "감동재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://yoyangmap.kr/",
-    "notice_url": "https://yoyangmap.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 성북구"
   },
   {
@@ -324,8 +324,8 @@
   {
     "name": "명성노인복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 성북구"
   },
   {
@@ -366,8 +366,8 @@
   {
     "name": "사랑주야간복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 성북구"
   },
   {
@@ -409,7 +409,7 @@
     "name": "서울시 성북구 재가노인복지기관",
     "type": "재가노인복지시설",
     "homepage": "https://www.jgnoin.co.kr/",
-    "notice_url": "https://www.jgnoin.co.kr/",
+    "notice_url": "https://www.jgnoin.co.kr/community/notice.php",
     "address": "서울특별시 성북구"
   },
   {
@@ -423,7 +423,7 @@
     "name": "선한이웃방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.ptcsw.or.kr/",
-    "notice_url": "https://www.ptcsw.or.kr/",
+    "notice_url": "https://www.ptcsw.or.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 성북구"
   },
   {
@@ -465,7 +465,7 @@
     "name": "스마일홈케어 재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://xn--o39a850bdrdu3acf99c.kr/",
-    "notice_url": "http://xn--o39a850bdrdu3acf99c.kr/",
+    "notice_url": "http://xn--o39a850bdrdu3acf99c.kr/bbs/board.php?bo_table=0401",
     "address": "서울특별시 성북구"
   },
   {
@@ -528,14 +528,14 @@
     "name": "예닮재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://yedam8230.adwinkorea.kr/",
-    "notice_url": "http://yedam8230.adwinkorea.kr/",
+    "notice_url": "http://yedam8230.adwinkorea.kr/bbs/sub03",
     "address": "서울특별시 성북구"
   },
   {
     "name": "온 방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://ondamcare.co.kr/",
-    "notice_url": "https://ondamcare.co.kr/",
+    "notice_url": "https://ondamcare.co.kr/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD",
     "address": "서울특별시 성북구"
   },
   {
@@ -590,8 +590,8 @@
   {
     "name": "정릉데이케어센터",
     "type": "재가노인복지시설",
-    "homepage": "https://yoyangmap.kr/",
-    "notice_url": "https://yoyangmap.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 성북구"
   },
   {
@@ -611,8 +611,8 @@
   {
     "name": "제이재가방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 성북구"
   },
   {
@@ -647,7 +647,7 @@
     "name": "진각홈케어 성북센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.jgcare.kr/",
-    "notice_url": "https://www.jgcare.kr/",
+    "notice_url": "https://www.jgcare.kr/community/notice.php",
     "address": "서울특별시 성북구"
   },
   {
@@ -667,8 +667,8 @@
   {
     "name": "케어닥 방문요양센터 길음파트너점",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 성북구"
   },
   {
@@ -696,21 +696,21 @@
     "name": "한결케어재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://bompic.go-ho.co.kr/",
-    "notice_url": "https://bompic.go-ho.co.kr/",
+    "notice_url": "https://bompic.go-ho.co.kr/community",
     "address": "서울특별시 성북구"
   },
   {
     "name": "한솔재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://hansolcare.kr/",
-    "notice_url": "http://hansolcare.kr/",
+    "notice_url": "http://hansolcare.kr/bbs/?bbs_category=9&category=4",
     "address": "서울특별시 성북구"
   },
   {
     "name": "행복다올재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://bompic.go-ho.co.kr/",
-    "notice_url": "https://bompic.go-ho.co.kr/",
+    "notice_url": "https://bompic.go-ho.co.kr/community",
     "address": "서울특별시 성북구"
   },
   {
@@ -738,7 +738,7 @@
     "name": "강북노인종합복지관",
     "type": "노인여가복지시설",
     "homepage": "https://gswc1.e-ncom.co.kr/",
-    "notice_url": "https://gswc1.e-ncom.co.kr/",
+    "notice_url": "https://gswc1.e-ncom.co.kr/bbs/noticeList.do",
     "address": "서울특별시 강북구"
   },
   {
@@ -780,7 +780,7 @@
     "name": "(주)실버웨이복지법인 강북노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.silverway.co.kr/",
-    "notice_url": "https://www.silverway.co.kr/",
+    "notice_url": "https://www.silverway.co.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 강북구"
   },
   {
@@ -801,7 +801,7 @@
     "name": "가은재가센터",
     "type": "재가노인복지시설",
     "homepage": "https://gaeuncare.kr/",
-    "notice_url": "https://gaeuncare.kr/",
+    "notice_url": "https://gaeuncare.kr/notice/",
     "address": "서울특별시 강북구"
   },
   {
@@ -885,7 +885,7 @@
     "name": "강북시니어방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://bompic.go-ho.co.kr/",
-    "notice_url": "https://bompic.go-ho.co.kr/",
+    "notice_url": "https://bompic.go-ho.co.kr/community",
     "address": "서울특별시 강북구"
   },
   {
@@ -920,7 +920,7 @@
     "name": "강북해오름데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.xn--2n1b78iqzlzmai8ch5uj4k.kr/",
-    "notice_url": "http://www.xn--2n1b78iqzlzmai8ch5uj4k.kr/",
+    "notice_url": "http://www.xn--2n1b78iqzlzmai8ch5uj4k.kr/bbs/sub04",
     "address": "서울특별시 강북구"
   },
   {
@@ -941,7 +941,7 @@
     "name": "고운날방문복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://bompic.go-ho.co.kr/",
-    "notice_url": "https://bompic.go-ho.co.kr/",
+    "notice_url": "https://bompic.go-ho.co.kr/community",
     "address": "서울특별시 강북구"
   },
   {
@@ -1101,8 +1101,8 @@
   {
     "name": "번동돌봄방문간호센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 강북구"
   },
   {
@@ -1410,14 +1410,14 @@
     "name": "푸른요양원",
     "type": "재가노인복지시설",
     "homepage": "http://xn--og5bnsvfo9bp9a.kr/",
-    "notice_url": "http://xn--og5bnsvfo9bp9a.kr/",
+    "notice_url": "http://xn--og5bnsvfo9bp9a.kr/bbs/board.php?bo_table=0601",
     "address": "서울특별시 강북구"
   },
   {
     "name": "하나재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://woorihanacare.co.kr/",
-    "notice_url": "https://woorihanacare.co.kr/",
+    "notice_url": "https://woorihanacare.co.kr/bbs/board.php?bo_table=B10",
     "address": "서울특별시 강북구"
   },
   {
@@ -1445,7 +1445,7 @@
     "name": "효엔재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.jobploy.kr/",
-    "notice_url": "https://www.jobploy.kr/",
+    "notice_url": "https://www.jobploy.kr/ko/recruit",
     "address": "서울특별시 강북구"
   },
   {
@@ -1522,7 +1522,7 @@
     "name": "129재가복지/방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1557,7 +1557,7 @@
     "name": "고은방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1620,7 +1620,7 @@
     "name": "늘푸른노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://npurun.ad-media.kr/",
-    "notice_url": "http://npurun.ad-media.kr/",
+    "notice_url": "http://npurun.ad-media.kr/bbs/s1",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1731,22 +1731,22 @@
   {
     "name": "보은데이케어센터",
     "type": "재가노인복지시설",
-    "homepage": "https://yoyangmap.kr/",
-    "notice_url": "https://yoyangmap.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 동대문구"
   },
   {
     "name": "사랑방문요양재가센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 동대문구"
   },
   {
     "name": "삼육간호보건대학부설삼육재가복지센타",
     "type": "재가노인복지시설",
-    "homepage": "https://yoyangmap.kr/",
-    "notice_url": "https://yoyangmap.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1760,14 +1760,14 @@
     "name": "새서울노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://seoulnoin.or.kr/",
-    "notice_url": "https://seoulnoin.or.kr/",
+    "notice_url": "https://seoulnoin.or.kr/intro/employment.asp",
     "address": "서울특별시 동대문구"
   },
   {
     "name": "서보재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1794,8 +1794,8 @@
   {
     "name": "소망재가복지 (단기보호, 방문요양)",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1809,7 +1809,7 @@
     "name": "수림재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://surimcare.co.kr/",
-    "notice_url": "http://surimcare.co.kr/",
+    "notice_url": "http://surimcare.co.kr/recruit.php",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1843,8 +1843,8 @@
   {
     "name": "올리브케어 노인복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1858,7 +1858,7 @@
     "name": "웰나우 데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://wellnowcenter.co.kr/",
-    "notice_url": "http://wellnowcenter.co.kr/",
+    "notice_url": "http://wellnowcenter.co.kr/21",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1879,14 +1879,14 @@
     "name": "은천소규모요양센터(나형)",
     "type": "재가노인복지시설",
     "homepage": "https://caredoc.kr/",
-    "notice_url": "https://caredoc.kr/",
+    "notice_url": "https://caredoc.kr/community",
     "address": "서울특별시 동대문구"
   },
   {
     "name": "은천치매단기보호센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.eunchon.or.kr/",
-    "notice_url": "http://www.eunchon.or.kr/",
+    "notice_url": "http://www.eunchon.or.kr/bbs/board.php?bo_table=talent",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1907,7 +1907,7 @@
     "name": "주사랑재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/",
-    "notice_url": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/",
+    "notice_url": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 동대문구"
   },
   {
@@ -1997,8 +1997,8 @@
   {
     "name": "행복나눔재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 동대문구"
   },
   {
@@ -2159,7 +2159,7 @@
     "name": "서울시 종로구 재가노인복지기관",
     "type": "재가노인복지시설",
     "homepage": "http://www.urimodoo.co.kr/",
-    "notice_url": "http://www.urimodoo.co.kr/",
+    "notice_url": "http://www.urimodoo.co.kr/sub/sub04_01.php",
     "address": "서울특별시 종로구"
   },
   {
@@ -2172,8 +2172,8 @@
   {
     "name": "아름다운실버데이케어",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 종로구"
   },
   {
@@ -2187,14 +2187,14 @@
     "name": "약손복지용구",
     "type": "재가노인복지시설",
     "homepage": "https://silverin.kr/",
-    "notice_url": "https://silverin.kr/",
+    "notice_url": "https://silverin.kr/bbs/board.php?bo_table=tl_winiz",
     "address": "서울특별시 종로구"
   },
   {
     "name": "엠더블유 요양원 병설 주야간보호센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.theteams.kr/",
-    "notice_url": "https://www.theteams.kr/",
+    "notice_url": "https://www.theteams.kr/recruit",
     "address": "서울특별시 종로구"
   },
   {
@@ -2208,7 +2208,7 @@
     "name": "우리하나재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://woorihanacare.co.kr/",
-    "notice_url": "https://woorihanacare.co.kr/",
+    "notice_url": "https://woorihanacare.co.kr/bbs/board.php?bo_table=B10",
     "address": "서울특별시 종로구"
   },
   {
@@ -2306,7 +2306,7 @@
     "name": "성동노인종합복지관",
     "type": "노인여가복지시설",
     "homepage": "https://www.sdsenior.or.kr/",
-    "notice_url": "https://www.sdsenior.or.kr/",
+    "notice_url": "https://www.sdsenior.or.kr/bbs/board.php?bo_table=SDS_1030&lang=ko&me_code=1030",
     "address": "서울특별시 성동구"
   },
   {
@@ -2362,14 +2362,14 @@
     "name": "용답동노인복지관",
     "type": "노인여가복지시설",
     "homepage": "http://www.ydscenter.org/",
-    "notice_url": "http://www.ydscenter.org/",
+    "notice_url": "http://www.ydscenter.org/sub_4/4_1.php",
     "address": "서울특별시 성동구"
   },
   {
     "name": "'(A)비지팅엔젤스 성동방문요양지점",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 성동구"
   },
   {
@@ -2404,7 +2404,7 @@
     "name": "(주)성동돌봄센터",
     "type": "재가노인복지시설",
     "homepage": "https://sd.sdcare.kr/",
-    "notice_url": "https://sd.sdcare.kr/",
+    "notice_url": "https://sd.sdcare.kr/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD",
     "address": "서울특별시 성동구"
   },
   {
@@ -2445,8 +2445,8 @@
   {
     "name": "금호무지개노인복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://yoyangmap.kr/",
-    "notice_url": "https://yoyangmap.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 성동구"
   },
   {
@@ -2516,7 +2516,7 @@
     "name": "샬롬노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.shalomsilver.co.kr/",
-    "notice_url": "http://www.shalomsilver.co.kr/",
+    "notice_url": "http://www.shalomsilver.co.kr/community01.htm",
     "address": "서울특별시 성동구"
   },
   {
@@ -2544,14 +2544,14 @@
     "name": "성동구립 사근동데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://daycare.sgdw.kr/",
-    "notice_url": "https://daycare.sgdw.kr/",
+    "notice_url": "https://daycare.sgdw.kr/job",
     "address": "서울특별시 성동구"
   },
   {
     "name": "성동구립사근동데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://daycare.sgdw.kr/",
-    "notice_url": "https://daycare.sgdw.kr/",
+    "notice_url": "https://daycare.sgdw.kr/job",
     "address": "서울특별시 성동구"
   },
   {
@@ -2593,7 +2593,7 @@
     "name": "시립동부치매단기보호센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.dbsc.or.kr/",
-    "notice_url": "http://www.dbsc.or.kr/",
+    "notice_url": "http://www.dbsc.or.kr/bbs/board.php?bo_table=0603",
     "address": "서울특별시 성동구"
   },
   {
@@ -2669,22 +2669,22 @@
   {
     "name": "행복나눔 재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 성동구"
   },
   {
     "name": "공릉노인복지관",
     "type": "노인여가복지시설",
     "homepage": "http://www.gnsc.or.kr/",
-    "notice_url": "http://www.gnsc.or.kr/",
+    "notice_url": "http://www.gnsc.or.kr/recruit",
     "address": "서울특별시 노원구"
   },
   {
     "name": "구립 수락노인종합복지관",
     "type": "노인여가복지시설",
     "homepage": "https://suraknoin.or.kr/",
-    "notice_url": "https://suraknoin.or.kr/",
+    "notice_url": "https://suraknoin.or.kr/bbs/board.php?bo_table=0202",
     "address": "서울특별시 노원구"
   },
   {
@@ -2698,7 +2698,7 @@
     "name": "월계노인복지관",
     "type": "노인여가복지시설",
     "homepage": "http://wwc.or.kr/",
-    "notice_url": "http://wwc.or.kr/",
+    "notice_url": "http://wwc.or.kr/board/?boardid=recruit",
     "address": "서울특별시 노원구"
   },
   {
@@ -2817,7 +2817,7 @@
     "name": "가나재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://ganacare100.co.kr/",
-    "notice_url": "http://ganacare100.co.kr/",
+    "notice_url": "http://ganacare100.co.kr/support_01.html",
     "address": "서울특별시 노원구"
   },
   {
@@ -2838,7 +2838,7 @@
     "name": "가온데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://xn--o39a24l0omzkesqaj6do8wcie.kr/",
-    "notice_url": "http://xn--o39a24l0omzkesqaj6do8wcie.kr/",
+    "notice_url": "http://xn--o39a24l0omzkesqaj6do8wcie.kr/page/alim/list_notice.php",
     "address": "서울특별시 노원구"
   },
   {
@@ -2851,8 +2851,8 @@
   {
     "name": "고마운재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 노원구"
   },
   {
@@ -2893,8 +2893,8 @@
   {
     "name": "나무 주간보호센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 노원구"
   },
   {
@@ -2908,7 +2908,7 @@
     "name": "날개재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://twcare.kr/",
-    "notice_url": "https://twcare.kr/",
+    "notice_url": "https://twcare.kr/news?bo_table=news",
     "address": "서울특별시 노원구"
   },
   {
@@ -2922,7 +2922,7 @@
     "name": "노원1치매데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.nowon.or.kr/",
-    "notice_url": "https://www.nowon.or.kr/",
+    "notice_url": "https://www.nowon.or.kr/bbs/board.php?bo_table=notice_02",
     "address": "서울특별시 노원구"
   },
   {
@@ -3012,8 +3012,8 @@
   {
     "name": "늘편한방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 노원구"
   },
   {
@@ -3048,7 +3048,7 @@
     "name": "담터재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/",
-    "notice_url": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/",
+    "notice_url": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 노원구"
   },
   {
@@ -3076,7 +3076,7 @@
     "name": "동행노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.omri.co.kr/",
-    "notice_url": "http://www.omri.co.kr/",
+    "notice_url": "https://www.omri.co.kr/sub21.html",
     "address": "서울특별시 노원구"
   },
   {
@@ -3139,7 +3139,7 @@
     "name": "모니카 복지용구센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 노원구"
   },
   {
@@ -3166,8 +3166,8 @@
   {
     "name": "불암방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 노원구"
   },
   {
@@ -3181,7 +3181,7 @@
     "name": "사랑재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/",
-    "notice_url": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/",
+    "notice_url": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 노원구"
   },
   {
@@ -3300,7 +3300,7 @@
     "name": "순수재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 노원구"
   },
   {
@@ -3412,14 +3412,14 @@
     "name": "이편한동행 사회적협동조합",
     "type": "재가노인복지시설",
     "homepage": "http://www.carewith.co.kr/",
-    "notice_url": "http://www.carewith.co.kr/",
+    "notice_url": "http://www.carewith.co.kr/Notice",
     "address": "서울특별시 노원구"
   },
   {
     "name": "정 참좋은 돌봄재가노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://chamjoeun.quv.kr/",
-    "notice_url": "https://chamjoeun.quv.kr/",
+    "notice_url": "https://chamjoeun.quv.kr/15",
     "address": "서울특별시 노원구"
   },
   {
@@ -3460,8 +3460,8 @@
   {
     "name": "주맘방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 노원구"
   },
   {
@@ -3510,7 +3510,7 @@
     "name": "참조은재가복지센타",
     "type": "재가노인복지시설",
     "homepage": "http://goodcenter.aym.co.kr/",
-    "notice_url": "http://goodcenter.aym.co.kr/",
+    "notice_url": "http://goodcenter.aym.co.kr/bbs/rwdboard",
     "address": "서울특별시 노원구"
   },
   {
@@ -3537,8 +3537,8 @@
   {
     "name": "태릉365데이케어센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 노원구"
   },
   {
@@ -3551,8 +3551,8 @@
   {
     "name": "토담방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 노원구"
   },
   {
@@ -3580,7 +3580,7 @@
     "name": "하나요양재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.ha-na.or.kr/",
-    "notice_url": "http://www.ha-na.or.kr/",
+    "notice_url": "http://www.ha-na.or.kr/board_notice01/board_list.asp",
     "address": "서울특별시 노원구"
   },
   {
@@ -3593,15 +3593,15 @@
   {
     "name": "하이재가방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 노원구"
   },
   {
     "name": "한마음방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "http://jcsilver.kr/",
-    "notice_url": "http://jcsilver.kr/",
+    "notice_url": "http://jcsilver.kr/bbs/content.php?co_id=s5_m3",
     "address": "서울특별시 노원구"
   },
   {
@@ -3628,8 +3628,8 @@
   {
     "name": "햇살방문요양복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 노원구"
   },
   {
@@ -3678,7 +3678,7 @@
     "name": "효심케어노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://xn--o80by8pwuai9y8hbhk.kr/",
-    "notice_url": "http://xn--o80by8pwuai9y8hbhk.kr/",
+    "notice_url": "http://xn--o80by8pwuai9y8hbhk.kr/#community-notice",
     "address": "서울특별시 노원구"
   },
   {
@@ -3804,7 +3804,7 @@
     "name": "안토재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.antocare.kr/",
-    "notice_url": "https://www.antocare.kr/",
+    "notice_url": "https://www.antocare.kr/bbs/board1",
     "address": "서울특별시 중구"
   },
   {
@@ -3881,7 +3881,7 @@
     "name": "해피움데이케어센",
     "type": "재가노인복지시설",
     "homepage": "http://www.happy-zone.kr/",
-    "notice_url": "http://www.happy-zone.kr/",
+    "notice_url": "http://www.happy-zone.kr/bbs/board.php?bo_table=table45",
     "address": "서울특별시 중구"
   },
   {
@@ -3964,15 +3964,15 @@
   {
     "name": "'YesCare'예스케어 주간보호 상봉 센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 중랑구"
   },
   {
     "name": "'YesCare'예스케어 주간보호 중랑 센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4006,8 +4006,8 @@
   {
     "name": "'은혜'재가노인복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4111,8 +4111,8 @@
   {
     "name": "가온재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4133,14 +4133,14 @@
     "name": "가정방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.gaoncare.kr/",
-    "notice_url": "https://www.gaoncare.kr/",
+    "notice_url": "https://www.gaoncare.kr/notices",
     "address": "서울특별시 중랑구"
   },
   {
     "name": "가족사랑 데이케어",
     "type": "재가노인복지시설",
     "homepage": "https://fdcc.co.kr/",
-    "notice_url": "https://fdcc.co.kr/",
+    "notice_url": "https://fdcc.co.kr/CSCenter",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4181,15 +4181,15 @@
   {
     "name": "국민재가노인복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 중랑구"
   },
   {
     "name": "굿모닝노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://goodcare0020.co.kr/",
-    "notice_url": "http://goodcare0020.co.kr/",
+    "notice_url": "http://goodcare0020.co.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4279,8 +4279,8 @@
   {
     "name": "다솜시니어방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4399,7 +4399,7 @@
     "name": "사랑나눔방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://xn--o39a30gita2sp3tyuibwgd7amz9a1oa22q31z.kr/",
-    "notice_url": "https://xn--o39a30gita2sp3tyuibwgd7amz9a1oa22q31z.kr/",
+    "notice_url": "https://xn--o39a30gita2sp3tyuibwgd7amz9a1oa22q31z.kr/#careers",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4412,8 +4412,8 @@
   {
     "name": "사랑방데이케어센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4567,7 +4567,7 @@
     "name": "양원사랑데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.yangwon9988.co.kr/",
-    "notice_url": "http://www.yangwon9988.co.kr/",
+    "notice_url": "http://www.yangwon9988.co.kr/html/sub05_01.php",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4601,8 +4601,8 @@
   {
     "name": "엠마오방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4910,7 +4910,7 @@
     "name": "행복사랑재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/",
-    "notice_url": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/",
+    "notice_url": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 중랑구"
   },
   {
@@ -4966,7 +4966,7 @@
     "name": "(A+)도봉재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://comfortablecare.itpage.kr/",
-    "notice_url": "https://comfortablecare.itpage.kr/",
+    "notice_url": "https://comfortablecare.itpage.kr/bbs/board.php?bo_table=basic4",
     "address": "서울특별시 도봉구"
   },
   {
@@ -4979,15 +4979,15 @@
   {
     "name": "(주)대교뉴이프 방문요양센터 도봉센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 도봉구"
   },
   {
     "name": "(주)사랑케어",
     "type": "재가노인복지시설",
     "homepage": "https://silverin.kr/",
-    "notice_url": "https://silverin.kr/",
+    "notice_url": "https://silverin.kr/bbs/board.php?bo_table=tl_winiz",
     "address": "서울특별시 도봉구"
   },
   {
@@ -5001,7 +5001,7 @@
     "name": "(주)실버웨이복지법인 도봉데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.silverway.co.kr/",
-    "notice_url": "https://www.silverway.co.kr/",
+    "notice_url": "https://www.silverway.co.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 도봉구"
   },
   {
@@ -5014,8 +5014,8 @@
   {
     "name": "365봄방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 도봉구"
   },
   {
@@ -5120,7 +5120,7 @@
     "name": "도봉인지재활데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://silverin.kr/",
-    "notice_url": "https://silverin.kr/",
+    "notice_url": "https://silverin.kr/bbs/board.php?bo_table=tl_winiz",
     "address": "서울특별시 도봉구"
   },
   {
@@ -5295,7 +5295,7 @@
     "name": "서울시 도봉구 재가노인복지기관",
     "type": "재가노인복지시설",
     "homepage": "https://welfare.dobong.go.kr/",
-    "notice_url": "https://welfare.dobong.go.kr/",
+    "notice_url": "https://welfare.dobong.go.kr/dobongBokji/bbs/BMSR00001/list.do?menuNo=200098",
     "address": "서울특별시 도봉구"
   },
   {
@@ -5337,7 +5337,7 @@
     "name": "성심데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://sswelfare.quv.kr/",
-    "notice_url": "https://sswelfare.quv.kr/",
+    "notice_url": "https://sswelfare.quv.kr/10",
     "address": "서울특별시 도봉구"
   },
   {
@@ -5386,7 +5386,7 @@
     "name": "아리아케어 방문요양 도봉 쌍문센터",
     "type": "재가노인복지시설",
     "homepage": "https://caredoc.kr/",
-    "notice_url": "https://caredoc.kr/",
+    "notice_url": "https://caredoc.kr/community",
     "address": "서울특별시 도봉구"
   },
   {
@@ -5463,7 +5463,7 @@
     "name": "우리 데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://oursdaycare.ad-media.kr/",
-    "notice_url": "http://oursdaycare.ad-media.kr/",
+    "notice_url": "http://oursdaycare.ad-media.kr/bbs/rwdboard",
     "address": "서울특별시 도봉구"
   },
   {
@@ -5477,7 +5477,7 @@
     "name": "우리재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://wooriwelfare.dothome.co.kr/",
-    "notice_url": "https://wooriwelfare.dothome.co.kr/",
+    "notice_url": "https://wooriwelfare.dothome.co.kr/notice",
     "address": "서울특별시 도봉구"
   },
   {
@@ -5595,8 +5595,8 @@
   {
     "name": "카네이션방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 도봉구"
   },
   {
@@ -5701,7 +5701,7 @@
     "name": "(사)굿하트광진재가노인지원센터",
     "type": "재가노인복지시설",
     "homepage": "http://gjgoodheart.or.kr/",
-    "notice_url": "http://gjgoodheart.or.kr/",
+    "notice_url": "http://gjgoodheart.or.kr/bbs/board.php?bo_table=b0401",
     "address": "서울특별시 광진구"
   },
   {
@@ -5750,14 +5750,14 @@
     "name": "광진노인보호센터",
     "type": "재가노인복지시설",
     "homepage": "http://kjsilver.or.kr/",
-    "notice_url": "http://kjsilver.or.kr/",
+    "notice_url": "http://kjsilver.or.kr/board_notice/board_list.asp",
     "address": "서울특별시 광진구"
   },
   {
     "name": "광진노인보호센터(주야간보호소)",
     "type": "재가노인복지시설",
     "homepage": "http://kjsilver.or.kr/",
-    "notice_url": "http://kjsilver.or.kr/",
+    "notice_url": "http://kjsilver.or.kr/board_notice/board_list.asp",
     "address": "서울특별시 광진구"
   },
   {
@@ -5875,8 +5875,8 @@
   {
     "name": "다온케어 재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 광진구"
   },
   {
@@ -5918,7 +5918,7 @@
     "name": "돌봄플러스센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.dadol.or.kr/",
-    "notice_url": "http://www.dadol.or.kr/",
+    "notice_url": "http://www.dadol.or.kr/board/notice",
     "address": "서울특별시 광진구"
   },
   {
@@ -5981,14 +5981,14 @@
     "name": "서울데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.seouldaycare.kr/",
-    "notice_url": "https://www.seouldaycare.kr/",
+    "notice_url": "https://www.seouldaycare.kr/page/alim/list_notice.php",
     "address": "서울특별시 광진구"
   },
   {
     "name": "서울시 광진구 재가노인복지기관",
     "type": "재가노인복지시설",
     "homepage": "http://gjgoodheart.or.kr/",
-    "notice_url": "http://gjgoodheart.or.kr/",
+    "notice_url": "http://gjgoodheart.or.kr/bbs/board.php?bo_table=b0401",
     "address": "서울특별시 광진구"
   },
   {
@@ -6043,15 +6043,15 @@
   {
     "name": "제이제이방문간호센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 광진구"
   },
   {
     "name": "천사간호요양통합센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 광진구"
   },
   {
@@ -6107,7 +6107,7 @@
     "name": "해피엘노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://place.udanax.org/",
-    "notice_url": "https://place.udanax.org/",
+    "notice_url": "https://place.udanax.org/community/explore",
     "address": "서울특별시 광진구"
   },
   {
@@ -6219,7 +6219,7 @@
     "name": "대한민국의원 방문간호센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.peonani.com/",
-    "notice_url": "https://www.peonani.com/",
+    "notice_url": "https://www.peonani.com/boards/2",
     "address": "서울특별시 용산구"
   },
   {
@@ -6275,14 +6275,14 @@
     "name": "서울시용산구재가노인복지기관",
     "type": "재가노인복지시설",
     "homepage": "https://yssilver.org/",
-    "notice_url": "https://yssilver.org/",
+    "notice_url": "https://yssilver.org/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD",
     "address": "서울특별시 용산구"
   },
   {
     "name": "아가페방문간호센터",
     "type": "재가노인복지시설",
     "homepage": "https://agapenurse.co.kr/",
-    "notice_url": "https://agapenurse.co.kr/",
+    "notice_url": "https://agapenurse.co.kr/12",
     "address": "서울특별시 용산구"
   },
   {
@@ -6331,7 +6331,7 @@
     "name": "차오름방문간호센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.chaor.org/",
-    "notice_url": "https://www.chaor.org/",
+    "notice_url": "https://www.chaor.org/500",
     "address": "서울특별시 용산구"
   },
   {
@@ -6366,7 +6366,7 @@
     "name": "서대문노인복지관 요양센터",
     "type": "노인의료복지시설",
     "homepage": "http://www.sdmsc.org/",
-    "notice_url": "http://www.sdmsc.org/",
+    "notice_url": "http://www.sdmsc.org/bbs/board.php?bo_table=recruit",
     "address": "서울특별시 서대문구"
   },
   {
@@ -6422,7 +6422,7 @@
     "name": "(협)효마을서대문복지촌1호",
     "type": "재가노인복지시설",
     "homepage": "https://www.sdmhmc.or.kr/",
-    "notice_url": "https://www.sdmhmc.or.kr/",
+    "notice_url": "https://www.sdmhmc.or.kr/boards/board/",
     "address": "서울특별시 서대문구"
   },
   {
@@ -6568,8 +6568,8 @@
   {
     "name": "든든재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 서대문구"
   },
   {
@@ -6583,7 +6583,7 @@
     "name": "문화촌데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://06933.xn--o80b449agwab0a.kr/",
-    "notice_url": "http://06933.xn--o80b449agwab0a.kr/",
+    "notice_url": "http://06933.xn--o80b449agwab0a.kr/page/alim/list_notice.php",
     "address": "서울특별시 서대문구"
   },
   {
@@ -6688,7 +6688,7 @@
     "name": "서대문한마음돌봄 사회적협동조합 사회서비스센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.sdmhmc.or.kr/",
-    "notice_url": "https://www.sdmhmc.or.kr/",
+    "notice_url": "https://www.sdmhmc.or.kr/boards/board/",
     "address": "서울특별시 서대문구"
   },
   {
@@ -6828,7 +6828,7 @@
     "name": "장수복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://jangsu.iposbiz.co.kr/",
-    "notice_url": "http://jangsu.iposbiz.co.kr/",
+    "notice_url": "http://jangsu.iposbiz.co.kr/bbs/board.php?bo_table=board",
     "address": "서울특별시 서대문구"
   },
   {
@@ -6919,7 +6919,7 @@
     "name": "마포노인종합복지관",
     "type": "노인여가복지시설",
     "homepage": "http://www.senior21.or.kr/",
-    "notice_url": "http://www.senior21.or.kr/",
+    "notice_url": "http://www.senior21.or.kr/bbs/board.php?bo_table=MPB_2020&lang=ko&me_code=2020",
     "address": "서울특별시 마포구"
   },
   {
@@ -7065,8 +7065,8 @@
   {
     "name": "브라보 데이케어 마포라운지",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 마포구"
   },
   {
@@ -7198,8 +7198,8 @@
   {
     "name": "우리마포데이케어센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 마포구"
   },
   {
@@ -7339,21 +7339,21 @@
     "name": "구립불광노인복지관",
     "type": "노인여가복지시설",
     "homepage": "http://bgsilver.org/",
-    "notice_url": "http://bgsilver.org/",
+    "notice_url": "http://bgsilver.org/info/notice.php",
     "address": "서울특별시 은평구"
   },
   {
     "name": "구립신사노인복지관",
     "type": "노인여가복지시설",
     "homepage": "http://www.sinsa9988.or.kr/",
-    "notice_url": "http://www.sinsa9988.or.kr/",
+    "notice_url": "http://www.sinsa9988.or.kr/weel_bbs/board.php?bo_table=sinsa_notice",
     "address": "서울특별시 은평구"
   },
   {
     "name": "구립역촌노인복지관",
     "type": "노인여가복지시설",
     "homepage": "https://idw.or.kr/",
-    "notice_url": "https://idw.or.kr/",
+    "notice_url": "https://idw.or.kr/community/recruit.php",
     "address": "서울특별시 은평구"
   },
   {
@@ -7430,7 +7430,7 @@
     "name": "KB골든라이프케어 은평 케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.kbgoldenlifecare.co.kr/",
-    "notice_url": "https://www.kbgoldenlifecare.co.kr/",
+    "notice_url": "https://www.kbgoldenlifecare.co.kr/page/sub1_3_1",
     "address": "서울특별시 은평구"
   },
   {
@@ -7443,8 +7443,8 @@
   {
     "name": "가나다방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 은평구"
   },
   {
@@ -7486,7 +7486,7 @@
     "name": "구산데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.gssilver.kr/",
-    "notice_url": "https://www.gssilver.kr/",
+    "notice_url": "https://www.gssilver.kr/page/alim/list_notice.php",
     "address": "서울특별시 은평구"
   },
   {
@@ -7576,8 +7576,8 @@
   {
     "name": "능력방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 은평구"
   },
   {
@@ -7765,8 +7765,8 @@
   {
     "name": "사드레 방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 은평구"
   },
   {
@@ -7822,7 +7822,7 @@
     "name": "서울재가노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://seoulnoin.or.kr/",
-    "notice_url": "https://seoulnoin.or.kr/",
+    "notice_url": "https://seoulnoin.or.kr/intro/employment.asp",
     "address": "서울특별시 은평구"
   },
   {
@@ -8024,8 +8024,8 @@
   {
     "name": "우리재가노인복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 은평구"
   },
   {
@@ -8193,7 +8193,7 @@
     "name": "재가노인지원서비스센터",
     "type": "재가노인복지시설",
     "homepage": "https://scsnoin.or.kr/",
-    "notice_url": "https://scsnoin.or.kr/",
+    "notice_url": "https://scsnoin.or.kr/p/job-posting",
     "address": "서울특별시 은평구"
   },
   {
@@ -8270,7 +8270,7 @@
     "name": "푸른 재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://xn--o39ak9wuucfzfrma351aqwdirt13g.kr/",
-    "notice_url": "https://xn--o39ak9wuucfzfrma351aqwdirt13g.kr/",
+    "notice_url": "https://xn--o39ak9wuucfzfrma351aqwdirt13g.kr/category/notice/",
     "address": "서울특별시 은평구"
   },
   {
@@ -8291,7 +8291,7 @@
     "name": "한마음노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://wmind.org/",
-    "notice_url": "http://wmind.org/",
+    "notice_url": "http://wmind.org/sub.php?menukey=6",
     "address": "서울특별시 은평구"
   },
   {
@@ -8410,7 +8410,7 @@
     "name": "'(A)비지팅엔젤스코리아",
     "type": "재가노인복지시설",
     "homepage": "https://visitingangels.co.kr/",
-    "notice_url": "https://visitingangels.co.kr/",
+    "notice_url": "https://visitingangels.co.kr/%ec%b1%84%ec%9a%a9/",
     "address": "서울특별시 강남구"
   },
   {
@@ -8444,8 +8444,8 @@
   {
     "name": "간호사와 함께 위드너스 재가센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 강남구"
   },
   {
@@ -8466,7 +8466,7 @@
     "name": "강남노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.yss.or.kr/",
-    "notice_url": "http://www.yss.or.kr/",
+    "notice_url": "http://www.yss.or.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 강남구"
   },
   {
@@ -8564,7 +8564,7 @@
     "name": "노인통합지원센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.knsc.or.kr/",
-    "notice_url": "https://www.knsc.or.kr/",
+    "notice_url": "https://www.knsc.or.kr/bbs/board.php?bo_table=04_01",
     "address": "서울특별시 강남구"
   },
   {
@@ -8626,8 +8626,8 @@
   {
     "name": "바른가족방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 강남구"
   },
   {
@@ -8739,7 +8739,7 @@
     "name": "압구정데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.agjdaycare.org/",
-    "notice_url": "https://www.agjdaycare.org/",
+    "notice_url": "https://www.agjdaycare.org/#notice",
     "address": "서울특별시 강남구"
   },
   {
@@ -8809,7 +8809,7 @@
     "name": "웰케어전국간호센터",
     "type": "재가노인복지시설",
     "homepage": "https://silverin.kr/",
-    "notice_url": "https://silverin.kr/",
+    "notice_url": "https://silverin.kr/bbs/board.php?bo_table=tl_winiz",
     "address": "서울특별시 강남구"
   },
   {
@@ -8872,7 +8872,7 @@
     "name": "한마음데이케어 방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://hanmaeumcare.kr/",
-    "notice_url": "https://hanmaeumcare.kr/",
+    "notice_url": "https://hanmaeumcare.kr/news?category=%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD",
     "address": "서울특별시 강남구"
   },
   {
@@ -8886,7 +8886,7 @@
     "name": "한양 간호요양센터(강남점)",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 강남구"
   },
   {
@@ -8998,7 +8998,7 @@
     "name": "구립서초데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.seochocare.co.kr/",
-    "notice_url": "http://www.seochocare.co.kr/",
+    "notice_url": "http://www.seochocare.co.kr/bbs/board.php?bo_table=0606",
     "address": "서울특별시 서초구"
   },
   {
@@ -9068,7 +9068,7 @@
     "name": "본마을데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.bondaycare.org/",
-    "notice_url": "http://www.bondaycare.org/",
+    "notice_url": "http://www.bondaycare.org/community/board_list.php",
     "address": "서울특별시 서초구"
   },
   {
@@ -9117,7 +9117,7 @@
     "name": "서초노인주간보호센터",
     "type": "재가노인복지시설",
     "homepage": "http://seochodaycare.org/",
-    "notice_url": "http://seochodaycare.org/",
+    "notice_url": "http://seochodaycare.org/community/board_list.php",
     "address": "서울특별시 서초구"
   },
   {
@@ -9166,14 +9166,14 @@
     "name": "성모노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://sungmocare.kr/",
-    "notice_url": "https://sungmocare.kr/",
+    "notice_url": "https://sungmocare.kr/notice",
     "address": "서울특별시 서초구"
   },
   {
     "name": "순시미 복지용구사업소 본점",
     "type": "재가노인복지시설",
     "homepage": "https://soonseememall.co.kr/",
-    "notice_url": "https://soonseememall.co.kr/",
+    "notice_url": "https://soonseememall.co.kr/board/공지사항/1/",
     "address": "서울특별시 서초구"
   },
   {
@@ -9187,7 +9187,7 @@
     "name": "스마일시니어 미소나래재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://angelsitter.co.kr/",
-    "notice_url": "https://angelsitter.co.kr/",
+    "notice_url": "https://angelsitter.co.kr/board.list.php?board=bbs&cate=공지사항",
     "address": "서울특별시 서초구"
   },
   {
@@ -9305,8 +9305,8 @@
   {
     "name": "'(A)비지팅엔젤스 동작방문요양지점",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 동작구"
   },
   {
@@ -9431,8 +9431,8 @@
   {
     "name": "단비방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 동작구"
   },
   {
@@ -9488,7 +9488,7 @@
     "name": "동작데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://djsw.or.kr/",
-    "notice_url": "https://djsw.or.kr/",
+    "notice_url": "https://djsw.or.kr/bbs/?bid=recruit",
     "address": "서울특별시 동작구"
   },
   {
@@ -9670,14 +9670,14 @@
     "name": "엄마사랑 재가노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://motherslove.kr/",
-    "notice_url": "http://motherslove.kr/",
+    "notice_url": "http://motherslove.kr/bbs/board.php?bo_table=contact",
     "address": "서울특별시 동작구"
   },
   {
     "name": "에덴방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 동작구"
   },
   {
@@ -9740,7 +9740,7 @@
     "name": "우리들데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://oursdaycare.ad-media.kr/",
-    "notice_url": "http://oursdaycare.ad-media.kr/",
+    "notice_url": "http://oursdaycare.ad-media.kr/bbs/rwdboard",
     "address": "서울특별시 동작구"
   },
   {
@@ -9831,7 +9831,7 @@
     "name": "한주노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://hanjufoundation.or.kr/",
-    "notice_url": "https://hanjufoundation.or.kr/",
+    "notice_url": "https://hanjufoundation.or.kr/notice?cat=134",
     "address": "서울특별시 동작구"
   },
   {
@@ -9886,8 +9886,8 @@
   {
     "name": "(주)감사하는사람들노인복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 영등포구"
   },
   {
@@ -9922,7 +9922,7 @@
     "name": "가족데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://fdcc.co.kr/",
-    "notice_url": "https://fdcc.co.kr/",
+    "notice_url": "https://fdcc.co.kr/CSCenter",
     "address": "서울특별시 영등포구"
   },
   {
@@ -10006,7 +10006,7 @@
     "name": "굿피플 복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.goodpeople1004.co.kr/",
-    "notice_url": "http://www.goodpeople1004.co.kr/",
+    "notice_url": "http://www.goodpeople1004.co.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 영등포구"
   },
   {
@@ -10145,8 +10145,8 @@
   {
     "name": "보태미 재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 영등포구"
   },
   {
@@ -10250,15 +10250,15 @@
   {
     "name": "수정재가방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 영등포구"
   },
   {
     "name": "스마일재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://xn--o39a850bdrdu3acf99c.kr/",
-    "notice_url": "http://xn--o39a850bdrdu3acf99c.kr/",
+    "notice_url": "http://xn--o39a850bdrdu3acf99c.kr/bbs/board.php?bo_table=0401",
     "address": "서울특별시 영등포구"
   },
   {
@@ -10286,7 +10286,7 @@
     "name": "에녹요양협동조합 주야간보호센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.xn--s39am7h7uljjem9fmoam7pe4sfvk.com/",
-    "notice_url": "http://www.xn--s39am7h7uljjem9fmoam7pe4sfvk.com/",
+    "notice_url": "http://www.xn--s39am7h7uljjem9fmoam7pe4sfvk.com/bbs/board.php?bo_table=notice",
     "address": "서울특별시 영등포구"
   },
   {
@@ -10439,8 +10439,8 @@
   {
     "name": "파인케어재가방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 영등포구"
   },
   {
@@ -10454,7 +10454,7 @@
     "name": "프라임헬스케어",
     "type": "재가노인복지시설",
     "homepage": "https://www.primehc.co.kr/",
-    "notice_url": "https://www.primehc.co.kr/",
+    "notice_url": "https://www.primehc.co.kr/board/employment/index.jsp",
     "address": "서울특별시 영등포구"
   },
   {
@@ -10468,14 +10468,14 @@
     "name": "해담재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://haedamcare.or.kr/",
-    "notice_url": "https://haedamcare.or.kr/",
+    "notice_url": "https://haedamcare.or.kr/news/notice/",
     "address": "서울특별시 영등포구"
   },
   {
     "name": "행복한동행재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 영등포구"
   },
   {
@@ -10496,7 +10496,7 @@
     "name": "문정노인종합복지관",
     "type": "노인여가복지시설",
     "homepage": "https://mjnoin.or.kr/",
-    "notice_url": "https://mjnoin.or.kr/",
+    "notice_url": "https://mjnoin.or.kr/bbs/board.php?bo_table=0306",
     "address": "서울특별시 송파구"
   },
   {
@@ -10615,7 +10615,7 @@
     "name": "가온 방문요양",
     "type": "재가노인복지시설",
     "homepage": "https://gaoncare.kr/",
-    "notice_url": "https://gaoncare.kr/",
+    "notice_url": "https://gaoncare.kr/notices",
     "address": "서울특별시 송파구"
   },
   {
@@ -10796,8 +10796,8 @@
   {
     "name": "바름재가방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 송파구"
   },
   {
@@ -10888,7 +10888,7 @@
     "name": "사랑재가노인요양센터",
     "type": "재가노인복지시설",
     "homepage": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/",
-    "notice_url": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/",
+    "notice_url": "http://xn--o39a92tlkevmexuas31aqtdirt.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 송파구"
   },
   {
@@ -10930,7 +10930,7 @@
     "name": "송파가족사랑방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "http://lovefamily.quv.kr/",
-    "notice_url": "http://lovefamily.quv.kr/",
+    "notice_url": "http://lovefamily.quv.kr/community",
     "address": "서울특별시 송파구"
   },
   {
@@ -11014,7 +11014,7 @@
     "name": "스마일시니어 잠실송파 방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 송파구"
   },
   {
@@ -11098,7 +11098,7 @@
     "name": "엘림노인복지원",
     "type": "재가노인복지시설",
     "homepage": "https://www.elimtown.kr/",
-    "notice_url": "https://www.elimtown.kr/",
+    "notice_url": "https://www.elimtown.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 송파구"
   },
   {
@@ -11188,8 +11188,8 @@
   {
     "name": "좋은아침 방문간호요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 송파구"
   },
   {
@@ -11224,7 +11224,7 @@
     "name": "케어닥 방문요양센터 송파점",
     "type": "재가노인복지시설",
     "homepage": "https://caredoc.kr/",
-    "notice_url": "https://caredoc.kr/",
+    "notice_url": "https://caredoc.kr/community",
     "address": "서울특별시 송파구"
   },
   {
@@ -11238,7 +11238,7 @@
     "name": "케이씨복지용구",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 송파구"
   },
   {
@@ -11385,7 +11385,7 @@
     "name": "관악노인종합복지관",
     "type": "노인여가복지시설",
     "homepage": "https://www.noinjigi.org/",
-    "notice_url": "https://www.noinjigi.org/",
+    "notice_url": "https://www.noinjigi.org/recruit",
     "address": "서울특별시 관악구"
   },
   {
@@ -11413,14 +11413,14 @@
     "name": "(사)미션앤컬처 재가노인지원센터",
     "type": "재가노인복지시설",
     "homepage": "http://mculture.or.kr/",
-    "notice_url": "http://mculture.or.kr/",
+    "notice_url": "http://mculture.or.kr/info.html",
     "address": "서울특별시 관악구"
   },
   {
     "name": "(주)대교뉴이프 방문요양센터 관악센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 관악구"
   },
   {
@@ -11664,15 +11664,15 @@
   {
     "name": "동화메디칼",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 관악구"
   },
   {
     "name": "두드림데이케어센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 관악구"
   },
   {
@@ -11707,7 +11707,7 @@
     "name": "미소방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.carejang.co.kr/",
-    "notice_url": "https://www.carejang.co.kr/",
+    "notice_url": "https://www.carejang.co.kr/75",
     "address": "서울특별시 관악구"
   },
   {
@@ -11818,15 +11818,15 @@
   {
     "name": "서울복십자의원 병설 재가노인복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 관악구"
   },
   {
     "name": "서울실버복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://ssilver.co.kr/",
-    "notice_url": "https://ssilver.co.kr/",
+    "notice_url": "https://ssilver.co.kr/board1",
     "address": "서울특별시 관악구"
   },
   {
@@ -11861,7 +11861,7 @@
     "name": "신원재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 관악구"
   },
   {
@@ -11874,8 +11874,8 @@
   {
     "name": "아이디 방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 관악구"
   },
   {
@@ -11888,8 +11888,8 @@
   {
     "name": "엔젤21세기방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 관악구"
   },
   {
@@ -11952,14 +11952,14 @@
     "name": "온누리",
     "type": "재가노인복지시설",
     "homepage": "https://www.onnuri.org/",
-    "notice_url": "https://www.onnuri.org/",
+    "notice_url": "https://www.onnuri.org/community/adult/%ec%98%a8%eb%9d%bc%ec%9d%b8-%ea%b3%b5%eb%8f%99%ec%b2%b4",
     "address": "서울특별시 관악구"
   },
   {
     "name": "온담 방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://bompic.go-ho.co.kr/",
-    "notice_url": "https://bompic.go-ho.co.kr/",
+    "notice_url": "https://bompic.go-ho.co.kr/community",
     "address": "서울특별시 관악구"
   },
   {
@@ -12134,7 +12134,7 @@
     "name": "호산나방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 관악구"
   },
   {
@@ -12197,7 +12197,7 @@
     "name": "신정종합사회복지관병설신정데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.shinjung.or.kr/",
-    "notice_url": "http://www.shinjung.or.kr/",
+    "notice_url": "http://www.shinjung.or.kr/menu/index.php?menu_str=0401&list_count=&sca=%EC%B1%84%EC%9A%A9",
     "address": "서울특별시 양천구"
   },
   {
@@ -12315,8 +12315,8 @@
   {
     "name": "건강장수 재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 양천구"
   },
   {
@@ -12337,7 +12337,7 @@
     "name": "굿케어재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://goodcare.korwnwn.co.kr/",
-    "notice_url": "http://goodcare.korwnwn.co.kr/",
+    "notice_url": "http://goodcare.korwnwn.co.kr/board/lists/board_program",
     "address": "서울특별시 양천구"
   },
   {
@@ -12378,8 +12378,8 @@
   {
     "name": "나이팅게일데이케어센터",
     "type": "재가노인복지시설",
-    "homepage": "https://yoyangmap.kr/",
-    "notice_url": "https://yoyangmap.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 양천구"
   },
   {
@@ -12463,7 +12463,7 @@
     "name": "대한재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.korwel.kr/",
-    "notice_url": "http://www.korwel.kr/",
+    "notice_url": "http://www.korwel.kr/notice",
     "address": "서울특별시 양천구"
   },
   {
@@ -12484,7 +12484,7 @@
     "name": "따뜻한 손길",
     "type": "재가노인복지시설",
     "homepage": "http://ddason.org/",
-    "notice_url": "http://ddason.org/",
+    "notice_url": "http://ddason.org/news/",
     "address": "서울특별시 양천구"
   },
   {
@@ -12567,8 +12567,8 @@
   {
     "name": "미소재활데이케어센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 양천구"
   },
   {
@@ -12645,7 +12645,7 @@
     "name": "수정실버케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.carejang.co.kr/",
-    "notice_url": "https://www.carejang.co.kr/",
+    "notice_url": "https://www.carejang.co.kr/75",
     "address": "서울특별시 양천구"
   },
   {
@@ -12686,8 +12686,8 @@
   {
     "name": "실버플러스양천복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 양천구"
   },
   {
@@ -12708,7 +12708,7 @@
     "name": "애린단기보호센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.wonjuwelfare.or.kr/",
-    "notice_url": "http://www.wonjuwelfare.or.kr/",
+    "notice_url": "http://www.wonjuwelfare.or.kr/bbs/board.php?bo_table=sub6_1",
     "address": "서울특별시 양천구"
   },
   {
@@ -12799,7 +12799,7 @@
     "name": "연세휴데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://yshuedaycare.co.kr/",
-    "notice_url": "https://yshuedaycare.co.kr/",
+    "notice_url": "https://yshuedaycare.co.kr/recruit.html",
     "address": "서울특별시 양천구"
   },
   {
@@ -12834,7 +12834,7 @@
     "name": "우리단기보호센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 양천구"
   },
   {
@@ -12981,14 +12981,14 @@
     "name": "케어닥 방문요양돌봄센터 양천파트너점",
     "type": "재가노인복지시설",
     "homepage": "https://caredoc.kr/",
-    "notice_url": "https://caredoc.kr/",
+    "notice_url": "https://caredoc.kr/community",
     "address": "서울특별시 양천구"
   },
   {
     "name": "푸른소나무주야간보호센터 목동점",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 양천구"
   },
   {
@@ -13016,7 +13016,7 @@
     "name": "한마음 재가방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.carejang.co.kr/",
-    "notice_url": "https://www.carejang.co.kr/",
+    "notice_url": "https://www.carejang.co.kr/75",
     "address": "서울특별시 양천구"
   },
   {
@@ -13079,7 +13079,7 @@
     "name": "효도랑재가방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 양천구"
   },
   {
@@ -13135,7 +13135,7 @@
     "name": "성가정노인종합복지관",
     "type": "노인여가복지시설",
     "homepage": "http://skjsenior.org/",
-    "notice_url": "http://skjsenior.org/",
+    "notice_url": "https://skjsenior.org/bbs/board.php?bo_table=0401",
     "address": "서울특별시 강동구"
   },
   {
@@ -13345,7 +13345,7 @@
     "name": "강동어르신가정돌봄센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 강동구"
   },
   {
@@ -13442,15 +13442,15 @@
   {
     "name": "다솜재가방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 강동구"
   },
   {
     "name": "다올림 노인복지재가센터",
     "type": "재가노인복지시설",
     "homepage": "https://thebestos.co.kr/",
-    "notice_url": "https://thebestos.co.kr/",
+    "notice_url": "https://thebestos.co.kr/#news-notice",
     "address": "서울특별시 강동구"
   },
   {
@@ -13540,8 +13540,8 @@
   {
     "name": "민들레방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 강동구"
   },
   {
@@ -13568,15 +13568,15 @@
   {
     "name": "백세동행 방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 강동구"
   },
   {
     "name": "백세재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://seniorhomecare.co.kr/",
-    "notice_url": "https://seniorhomecare.co.kr/",
+    "notice_url": "https://seniorhomecare.co.kr/report",
     "address": "서울특별시 강동구"
   },
   {
@@ -13604,7 +13604,7 @@
     "name": "새살방문간호센터",
     "type": "재가노인복지시설",
     "homepage": "https://silverin.kr/",
-    "notice_url": "https://silverin.kr/",
+    "notice_url": "https://silverin.kr/bbs/board.php?bo_table=tl_winiz",
     "address": "서울특별시 강동구"
   },
   {
@@ -13779,7 +13779,7 @@
     "name": "청담원 강동누리 재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://caredot.co.kr/",
-    "notice_url": "https://caredot.co.kr/",
+    "notice_url": "https://caredot.co.kr/careers",
     "address": "서울특별시 강동구"
   },
   {
@@ -13792,8 +13792,8 @@
   {
     "name": "케어닥 재가방문요양돌봄센터 명일파트너점",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 강동구"
   },
   {
@@ -13814,7 +13814,7 @@
     "name": "한국돌봄지원재단 사회적협동조합",
     "type": "재가노인복지시설",
     "homepage": "http://xn--3e0bw4jksifmz.kr/",
-    "notice_url": "http://xn--3e0bw4jksifmz.kr/",
+    "notice_url": "http://xn--3e0bw4jksifmz.kr/bbs/board.php?bo_table=notice",
     "address": "서울특별시 강동구"
   },
   {
@@ -13960,8 +13960,8 @@
   {
     "name": "가치돌봄방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 구로구"
   },
   {
@@ -13974,8 +13974,8 @@
   {
     "name": "강남은혜재가요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 구로구"
   },
   {
@@ -13989,7 +13989,7 @@
     "name": "공감재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.naju.go.kr/",
-    "notice_url": "https://www.naju.go.kr/",
+    "notice_url": "https://www.naju.go.kr/www/administration/notice/recruit_news_new",
     "address": "서울특별시 구로구"
   },
   {
@@ -14093,8 +14093,8 @@
   {
     "name": "구하나재가방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 구로구"
   },
   {
@@ -14164,7 +14164,7 @@
     "name": "돌봄재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.dolbomeum.co.kr/",
-    "notice_url": "https://www.dolbomeum.co.kr/",
+    "notice_url": "https://www.dolbomeum.co.kr/careers",
     "address": "서울특별시 구로구"
   },
   {
@@ -14402,7 +14402,7 @@
     "name": "좋은돌봄재가노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://chamjoeun.quv.kr/",
-    "notice_url": "https://chamjoeun.quv.kr/",
+    "notice_url": "https://chamjoeun.quv.kr/15",
     "address": "서울특별시 구로구"
   },
   {
@@ -14423,7 +14423,7 @@
     "name": "참조은재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://goodcenter.aym.co.kr/",
-    "notice_url": "http://goodcenter.aym.co.kr/",
+    "notice_url": "http://goodcenter.aym.co.kr/bbs/rwdboard",
     "address": "서울특별시 구로구"
   },
   {
@@ -14478,8 +14478,8 @@
   {
     "name": "행복한주야간보호센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 구로구"
   },
   {
@@ -14492,8 +14492,8 @@
   {
     "name": "효다함재가노인복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://yoyangmap.kr/",
-    "notice_url": "https://yoyangmap.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 구로구"
   },
   {
@@ -14548,8 +14548,8 @@
   {
     "name": "(A)비지팅엔젤스 금천시흥방문요양지점",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 금천구"
   },
   {
@@ -14570,7 +14570,7 @@
     "name": "(사)굿하트 금천데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "http://goodheart.or.kr/",
-    "notice_url": "http://goodheart.or.kr/",
+    "notice_url": "http://goodheart.or.kr/bbs/board.php?bo_table=b0401",
     "address": "서울특별시 금천구"
   },
   {
@@ -14633,7 +14633,7 @@
     "name": "그린메디칼",
     "type": "재가노인복지시설",
     "homepage": "http://greenmedical.kr/",
-    "notice_url": "http://greenmedical.kr/",
+    "notice_url": "http://greenmedical.kr/sub/sub04_01.php",
     "address": "서울특별시 금천구"
   },
   {
@@ -14654,7 +14654,7 @@
     "name": "금천나비재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.silver-information.com/",
-    "notice_url": "https://www.silver-information.com/",
+    "notice_url": "https://www.silver-information.com/notice",
     "address": "서울특별시 금천구"
   },
   {
@@ -14688,8 +14688,8 @@
   {
     "name": "금천희망데이케어센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 금천구"
   },
   {
@@ -14815,7 +14815,7 @@
     "name": "우리 재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://wooriwelfare.dothome.co.kr/",
-    "notice_url": "https://wooriwelfare.dothome.co.kr/",
+    "notice_url": "https://wooriwelfare.dothome.co.kr/notice",
     "address": "서울특별시 금천구"
   },
   {
@@ -14857,7 +14857,7 @@
     "name": "한결방문요양센터",
     "type": "재가노인복지시설",
     "homepage": "http://xn--z92b7qz9tu3a65ak8q.kr/",
-    "notice_url": "http://xn--z92b7qz9tu3a65ak8q.kr/",
+    "notice_url": "http://xn--z92b7qz9tu3a65ak8q.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/",
     "address": "서울특별시 금천구"
   },
   {
@@ -14899,7 +14899,7 @@
     "name": "허준의료기",
     "type": "재가노인복지시설",
     "homepage": "https://silvermedicalmall.kr/",
-    "notice_url": "https://silvermedicalmall.kr/",
+    "notice_url": "https://silvermedicalmall.kr/board/basic/list.html?board_no=1",
     "address": "서울특별시 금천구"
   },
   {
@@ -15052,8 +15052,8 @@
   {
     "name": "강서나눔통합돌봄센터",
     "type": "재가노인복지시설",
-    "homepage": "https://search.caremoa.kr/",
-    "notice_url": "https://search.caremoa.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 강서구"
   },
   {
@@ -15129,8 +15129,8 @@
   {
     "name": "강서은혜재가복지센터",
     "type": "재가노인복지시설",
-    "homepage": "https://www.silvercarekorea.com/",
-    "notice_url": "https://www.silvercarekorea.com/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 강서구"
   },
   {
@@ -15339,8 +15339,8 @@
   {
     "name": "더돌봄재가방문요양센터",
     "type": "재가노인복지시설",
-    "homepage": "https://care.heyinfo.co.kr/",
-    "notice_url": "https://care.heyinfo.co.kr/",
+    "homepage": "",
+    "notice_url": "",
     "address": "서울특별시 강서구"
   },
   {
@@ -15354,7 +15354,7 @@
     "name": "돌봄의정석 재가노인복지센터",
     "type": "재가노인복지시설",
     "homepage": "https://www.carebasic.kr/",
-    "notice_url": "https://www.carebasic.kr/",
+    "notice_url": "https://www.carebasic.kr/bbs/sub3_2",
     "address": "서울특별시 강서구"
   },
   {
@@ -15501,7 +15501,7 @@
     "name": "선한재가복지센터",
     "type": "재가노인복지시설",
     "homepage": "http://www.xn--939a200awua18lcngntb.org/",
-    "notice_url": "http://www.xn--939a200awua18lcngntb.org/",
+    "notice_url": "http://www.xn--939a200awua18lcngntb.org/bbs/board.php?bo_table=notice",
     "address": "서울특별시 강서구"
   },
   {
@@ -15760,7 +15760,7 @@
     "name": "케세라(주)",
     "type": "재가노인복지시설",
     "homepage": "https://www.kesera.co.kr/",
-    "notice_url": "https://www.kesera.co.kr/",
+    "notice_url": "https://www.kesera.co.kr/board/free/list.html?board_no=1",
     "address": "서울특별시 강서구"
   },
   {
@@ -15851,7 +15851,7 @@
     "name": "행복한데이케어센터",
     "type": "재가노인복지시설",
     "homepage": "https://114.ai.kr/",
-    "notice_url": "https://114.ai.kr/",
+    "notice_url": "https://114.ai.kr/community",
     "address": "서울특별시 강서구"
   },
   {
