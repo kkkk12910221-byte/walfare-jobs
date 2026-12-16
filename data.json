@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 20:49:10 KST",
+  "updated_at": "2026-12-16 19:36:46 KST",
   "centers": {
     "시립성북노인종합복지관": {
       "name": "시립성북노인종합복지관",
@@ -663,16 +663,6 @@
         },
         {
           "category": "기타",
-          "title": "진각홈케어 성북센터 정규직 사회복지사 채용(재공고)",
-          "start_date": "2025-08-12",
-          "end_date": "2025-08-20",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "https://www.jgcare.kr/community/notice.php?boardid=notice&mode=view&idx=34&sk=&sw=&offset=&category="
-        },
-        {
-          "category": "기타",
           "title": "진각홈케어 성북센터 정규직 사회복지사 채용 면접 결과 안내",
           "start_date": "",
           "end_date": "",
@@ -680,6 +670,16 @@
           "final_result_date": "2025-08-04",
           "join_date": "",
           "url": "https://www.jgcare.kr/community/notice.php?boardid=notice&mode=view&idx=33&sk=&sw=&offset=&category="
+        },
+        {
+          "category": "기타",
+          "title": "진각홈케어 성북센터 정규직 사회복지사 채용(재공고)",
+          "start_date": "2025-08-12",
+          "end_date": "2025-08-20",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://www.jgcare.kr/community/notice.php?boardid=notice&mode=view&idx=34&sk=&sw=&offset=&category="
         }
       ]
     },
@@ -1458,16 +1458,6 @@
       "jobs": [
         {
           "category": "기타",
-          "title": "푸른요양원 신규 (간호사, 간호조무사, 요양보호사) 채용 모집 공고",
-          "start_date": "2026-04-01",
-          "end_date": "2026-06-30",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://xn--og5bnsvfo9bp9a.kr/bbs/board.php?bo_table=0601&wr_id=3"
-        },
-        {
-          "category": "기타",
           "title": "푸른요양원 신규 (물리치료사, 작업치료사) 채용 모집 공고",
           "start_date": "2026-04-01",
           "end_date": "",
@@ -1475,6 +1465,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://xn--og5bnsvfo9bp9a.kr/bbs/board.php?bo_table=0601&wr_id=8"
+        },
+        {
+          "category": "기타",
+          "title": "푸른요양원 신규 (간호사, 간호조무사, 요양보호사) 채용 모집 공고",
+          "start_date": "2026-04-01",
+          "end_date": "2026-06-30",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://xn--og5bnsvfo9bp9a.kr/bbs/board.php?bo_table=0601&wr_id=3"
         }
       ]
     },
@@ -1848,7 +1848,18 @@
       "type": "재가노인복지시설",
       "homepage": "https://seoulnoin.or.kr/",
       "address": "서울특별시 동대문구",
-      "jobs": []
+      "jobs": [
+        {
+          "category": "기타",
+          "title": "서울노인복지센터 직원 채용 공고(사회복지사, 상담센터 상담사)",
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-11",
+          "doc_result_date": "2026-12-15",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://seoulnoin.or.kr/intro/employment_View.asp?recruit_idx=44"
+        }
+      ]
     },
     "서보재가복지센터": {
       "name": "서보재가복지센터",
@@ -2088,16 +2099,6 @@
         },
         {
           "category": "기타",
-          "title": "[은천요양원] 조리원(조리사) 구인합니다.",
-          "start_date": "2026-04-14",
-          "end_date": "2026-06-14",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.eunchon.or.kr/bbs/board.php?bo_table=talent&wr_id=128"
-        },
-        {
-          "category": "기타",
           "title": "[은천요양원] 계약직 사회복지사 채용 공고",
           "start_date": "2026-04-01",
           "end_date": "",
@@ -2115,6 +2116,16 @@
           "final_result_date": "2026-03-23",
           "join_date": "",
           "url": "http://www.eunchon.or.kr/bbs/board.php?bo_table=talent&wr_id=125"
+        },
+        {
+          "category": "기타",
+          "title": "[은천요양원] 조리원(조리사) 구인합니다.",
+          "start_date": "2026-04-14",
+          "end_date": "2026-06-14",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://www.eunchon.or.kr/bbs/board.php?bo_table=talent&wr_id=128"
         }
       ]
     },
@@ -2645,6 +2656,16 @@
           "final_result_date": "2026-03-23",
           "join_date": "",
           "url": "http://www.ydscenter.org/sub_4/4_1.php?mode=view&number=4172&page=1&b_name=notice"
+        },
+        {
+          "category": "기타",
+          "title": "용답동노인복지관 2026년 1차 직원 채용공고",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://www.ydscenter.org/sub_4/4_1.php?mode=view&number=4170&page=1&b_name=notice"
         }
       ]
     },
@@ -2889,6 +2910,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "https://daycare.sgdw.kr/job/3"
+        },
+        {
+          "category": "기타",
+          "title": "[채용] 성동구립 사근동데이케어센터 요양보호사(주간) 최종 합격자 발표 안내",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "2026-12-16",
+          "join_date": "",
+          "url": "https://daycare.sgdw.kr/job/4"
         }
       ]
     },
@@ -2917,6 +2948,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "https://daycare.sgdw.kr/job/2"
+        },
+        {
+          "category": "기타",
+          "title": "[채용] 성동구립 사근동데이케어센터 요양보호사(주간) 최종 합격자 발표 안내",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "2026-12-16",
+          "join_date": "",
+          "url": "https://daycare.sgdw.kr/job/4"
         }
       ]
     },
@@ -6325,6 +6366,26 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://gjgoodheart.or.kr/bbs/board.php?bo_table=b0401&wr_id=125"
+        },
+        {
+          "category": "기타",
+          "title": "2026년 사회복지사 현장 실습생 모집",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://gjgoodheart.or.kr/bbs/board.php?bo_table=b0401&wr_id=135"
+        },
+        {
+          "category": "기타",
+          "title": "서울시광진구재가노인복지기관 정규직 사회복지사 채용 공고",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://gjgoodheart.or.kr/bbs/board.php?bo_table=b0401&wr_id=123"
         }
       ]
     },
@@ -6415,6 +6476,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://kjsilver.or.kr/board_notice/board_content.asp?board_idx=338&tname=board_notice&page1=1"
+        },
+        {
+          "category": "기타",
+          "title": "[채용결과] 광진노인보호센터 데이케어센터 야간요양보호사",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "2026-05-29",
+          "join_date": "",
+          "url": "http://kjsilver.or.kr/board_notice/board_content.asp?board_idx=337&tname=board_notice&page1=1"
         }
       ]
     },
@@ -6456,16 +6527,6 @@
         },
         {
           "category": "기타",
-          "title": "[채용공고]광진노인보호센터 데이케어센터 요양보호사 구인",
-          "start_date": "2026-06-08",
-          "end_date": "2026-06-22",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://kjsilver.or.kr/board_notice/board_content.asp?board_idx=338&tname=board_notice&page1=1"
-        },
-        {
-          "category": "기타",
           "title": "[채용결과] 광진노인보호센터 데이케어센터 야간요양보호사",
           "start_date": "",
           "end_date": "",
@@ -6473,6 +6534,16 @@
           "final_result_date": "2026-05-29",
           "join_date": "",
           "url": "http://kjsilver.or.kr/board_notice/board_content.asp?board_idx=337&tname=board_notice&page1=1"
+        },
+        {
+          "category": "기타",
+          "title": "[채용공고]광진노인보호센터 데이케어센터 요양보호사 구인",
+          "start_date": "2026-06-08",
+          "end_date": "2026-06-22",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://kjsilver.or.kr/board_notice/board_content.asp?board_idx=338&tname=board_notice&page1=1"
         }
       ]
     },
@@ -6705,7 +6776,28 @@
       "type": "재가노인복지시설",
       "homepage": "http://gjgoodheart.or.kr/",
       "address": "서울특별시 광진구",
-      "jobs": []
+      "jobs": [
+        {
+          "category": "기타",
+          "title": "서울시광진구재가노인복지기관 정규직 사회복지사 채용 면접 심사 결과 공고",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "2026-02-24",
+          "join_date": "",
+          "url": "http://gjgoodheart.or.kr/bbs/board.php?bo_table=b0401&wr_id=126"
+        },
+        {
+          "category": "기타",
+          "title": "서울시광진구재가노인복지기관 사회복지사(정규직) 채용 1차 서류전형 합격자 및 2차 면접전형 일시 공고",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "2026-02-19",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://gjgoodheart.or.kr/bbs/board.php?bo_table=b0401&wr_id=125"
+        }
+      ]
     },
     "실로암 메디칼": {
       "name": "실로암 메디칼",
@@ -8136,6 +8228,16 @@
           "final_result_date": "",
           "join_date": "2027-01-04",
           "url": "http://www.sinsa9988.or.kr/weel_bbs/board.php?bo_table=sinsa_notice&wr_id=1529"
+        },
+        {
+          "category": "기타",
+          "title": "[홍보] 2026년 노인일자리 및 사회활동지원사업 공익활동형 참여자를 모집합니다.",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://www.sinsa9988.or.kr/weel_bbs/board.php?bo_table=sinsa_notice&wr_id=1533"
         }
       ]
     },
@@ -8177,46 +8279,6 @@
         },
         {
           "category": "기타",
-          "title": "2026년 붓다마을 요양원 사회복지사 채용공고 법인산하 2026-10-07 조회 125",
-          "start_date": "2026-10-07",
-          "end_date": "2026-10-21",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "https://idw.or.kr/community/recruit.php?boardid=recruit&mode=view&idx=22&sk=&sw=&offset=&category="
-        },
-        {
-          "category": "기타",
-          "title": "2026년 붓다마을 요양원 간호사(팀장급) 채용공고 법인산하 2026-09-03 조회 99",
-          "start_date": "2026-09-03",
-          "end_date": "2026-09-17",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "https://idw.or.kr/community/recruit.php?boardid=recruit&mode=view&idx=21&sk=&sw=&offset=&category="
-        },
-        {
-          "category": "기타",
-          "title": "2026년 붓다마을 요양원 사회복지사 채용공고 법인산하 2026-09-01 조회 115",
-          "start_date": "2026-09-02",
-          "end_date": "2026-09-16",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "https://idw.or.kr/community/recruit.php?boardid=recruit&mode=view&idx=20&sk=&sw=&offset=&category="
-        },
-        {
-          "category": "기타",
-          "title": "2026년 붓다마을 요양원 구내식당 조리원 채용공고(긴급) 법인산하 2026-08-12 조회 92",
-          "start_date": "2026-08-12",
-          "end_date": "2026-08-19",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "https://idw.or.kr/community/recruit.php?boardid=recruit&mode=view&idx=19&sk=&sw=&offset=&category="
-        },
-        {
-          "category": "기타",
           "title": "2026년 붓다마을 요양원 조리 채용 최종합격자 발표 법인산하 2026-08-06 조회 88",
           "start_date": "",
           "end_date": "",
@@ -8244,6 +8306,46 @@
           "final_result_date": "2026-07-23",
           "join_date": "",
           "url": "https://idw.or.kr/community/recruit.php?boardid=recruit&mode=view&idx=14&sk=&sw=&offset=&category="
+        },
+        {
+          "category": "기타",
+          "title": "2026년 붓다마을 요양원 사회복지사 채용공고 법인산하 2026-10-07 조회 126",
+          "start_date": "2026-10-07",
+          "end_date": "2026-10-21",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://idw.or.kr/community/recruit.php?boardid=recruit&mode=view&idx=22&sk=&sw=&offset=&category="
+        },
+        {
+          "category": "기타",
+          "title": "2026년 붓다마을 요양원 간호사(팀장급) 채용공고 법인산하 2026-09-03 조회 101",
+          "start_date": "2026-09-03",
+          "end_date": "2026-09-17",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://idw.or.kr/community/recruit.php?boardid=recruit&mode=view&idx=21&sk=&sw=&offset=&category="
+        },
+        {
+          "category": "기타",
+          "title": "2026년 붓다마을 요양원 사회복지사 채용공고 법인산하 2026-09-01 조회 116",
+          "start_date": "2026-09-02",
+          "end_date": "2026-09-16",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://idw.or.kr/community/recruit.php?boardid=recruit&mode=view&idx=20&sk=&sw=&offset=&category="
+        },
+        {
+          "category": "기타",
+          "title": "2026년 붓다마을 요양원 구내식당 조리원 채용공고(긴급) 법인산하 2026-08-12 조회 94",
+          "start_date": "2026-08-12",
+          "end_date": "2026-08-19",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://idw.or.kr/community/recruit.php?boardid=recruit&mode=view&idx=19&sk=&sw=&offset=&category="
         }
       ]
     },
@@ -9325,6 +9427,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://wmind.org/sub.php?id=notice&mode=view&menukey=26&idx=514&page=1"
+        },
+        {
+          "category": "기타",
+          "title": "열린세상 대체인력 모집",
+          "start_date": "2026-07-14",
+          "end_date": "2026-07-29",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://wmind.org/sub.php?id=notice&mode=view&menukey=26&idx=503&page=1"
         }
       ]
     },
@@ -10023,16 +10135,6 @@
         },
         {
           "category": "기타",
-          "title": "한마음데이케어방문요양센터_주야간보호 요양보호사구인",
-          "start_date": "2026-05-26",
-          "end_date": "2026-06-12",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "https://hanmaeumcare.kr/news/legacy-notice-368661"
-        },
-        {
-          "category": "기타",
           "title": "한마음데이케어방문요양센터_재가요양보호사구인",
           "start_date": "2026-05-18",
           "end_date": "",
@@ -10040,6 +10142,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "https://hanmaeumcare.kr/news/legacy-notice-367040"
+        },
+        {
+          "category": "기타",
+          "title": "한마음데이케어방문요양센터_주야간보호 요양보호사구인",
+          "start_date": "2026-05-26",
+          "end_date": "2026-06-12",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://hanmaeumcare.kr/news/legacy-notice-368661"
         },
         {
           "category": "기타",
@@ -10300,16 +10412,6 @@
         },
         {
           "category": "기타",
-          "title": "구립서초데이케어센터 종사자(요양보호사(야간),운전원) 긴급 채용공고",
-          "start_date": "2026-10-30",
-          "end_date": "2026-11-06",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.seochocare.co.kr/bbs/board.php?bo_table=0606&wr_id=112"
-        },
-        {
-          "category": "기타",
           "title": "구립서초데이케어센터 종사자(요양보호사) 최종합격 결과 공고",
           "start_date": "",
           "end_date": "",
@@ -10327,16 +10429,6 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://www.seochocare.co.kr/bbs/board.php?bo_table=0606&wr_id=110"
-        },
-        {
-          "category": "기타",
-          "title": "구립서초데이케어센터 과장(출산,육아대체) 채용공고",
-          "start_date": "2026-10-21",
-          "end_date": "2026-11-04",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.seochocare.co.kr/bbs/board.php?bo_table=0606&wr_id=109"
         },
         {
           "category": "기타",
@@ -10367,6 +10459,26 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://www.seochocare.co.kr/bbs/board.php?bo_table=0606&wr_id=103"
+        },
+        {
+          "category": "기타",
+          "title": "구립서초데이케어센터 종사자(요양보호사(야간),운전원) 긴급 채용공고",
+          "start_date": "2026-10-30",
+          "end_date": "2026-11-06",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://www.seochocare.co.kr/bbs/board.php?bo_table=0606&wr_id=112"
+        },
+        {
+          "category": "기타",
+          "title": "구립서초데이케어센터 과장(출산,육아대체) 채용공고",
+          "start_date": "2026-10-21",
+          "end_date": "2026-11-04",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://www.seochocare.co.kr/bbs/board.php?bo_table=0606&wr_id=109"
         }
       ]
     },
@@ -11231,6 +11343,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "https://hanjufoundation.or.kr/hanju/notice/41675"
+        },
+        {
+          "category": "기타",
+          "title": "번호 237 시립관악노인종합복지관 시설장 공개채용 결과 2026.05.27",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "2026-05-27",
+          "join_date": "",
+          "url": "https://hanjufoundation.or.kr/hanju/notice/41683"
         }
       ]
     },
@@ -13721,6 +13843,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://www.shinjung.or.kr/menu/index.php?menu_str=0401&wr_id=1603&page=1"
+        },
+        {
+          "category": "기타",
+          "title": "[강사 채용] 어르신 프로그램 우쿨렐레 강사 채용 모집 공고",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://www.shinjung.or.kr/menu/index.php?menu_str=0401&wr_id=1619&page=1"
         }
       ]
     },
@@ -14233,7 +14365,38 @@
       "type": "재가노인복지시설",
       "homepage": "http://www.wonjuwelfare.or.kr/",
       "address": "서울특별시 양천구",
-      "jobs": []
+      "jobs": [
+        {
+          "category": "기타",
+          "title": "2026년 꿈꾸는나무 주간보호센터 기능직 구인 …",
+          "start_date": "2026-12-15",
+          "end_date": "2026-12-30",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://www.wonjuwelfare.or.kr/bbs/board.php?bo_table=sub6_1&wr_id=824"
+        },
+        {
+          "category": "기타",
+          "title": "꿈꾸는나무 단기보호센터 2026년 채용 면접 결…",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "2026-12-12",
+          "join_date": "2026-12-16",
+          "url": "http://www.wonjuwelfare.or.kr/bbs/board.php?bo_table=sub6_1&wr_id=821"
+        },
+        {
+          "category": "기타",
+          "title": "2026년 꿈꾸는나무 주간보호센터 기능직 채용…",
+          "start_date": "2026-11-30",
+          "end_date": "2026-12-14",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://www.wonjuwelfare.or.kr/bbs/board.php?bo_table=sub6_1&wr_id=815"
+        }
+      ]
     },
     "양천나루재가복지센터": {
       "name": "양천나루재가복지센터",
@@ -15385,6 +15548,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "https://caredot.co.kr/careers/21"
+        },
+        {
+          "category": "기타",
+          "title": "채용공고 등록하기",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://caredot.co.kr/org/jobs/create"
         }
       ]
     },
@@ -16219,6 +16392,16 @@
           "final_result_date": "2023-05-17",
           "join_date": "",
           "url": "http://goodheart.or.kr/bbs/board.php?bo_table=b0401&wr_id=21"
+        },
+        {
+          "category": "기타",
+          "title": "굿하트 광진재가노인지원센터 시설장 채용 최종 합격자 발표",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "2024-06-05",
+          "final_result_date": "2024-06-12",
+          "join_date": "",
+          "url": "http://goodheart.or.kr/bbs/board.php?bo_table=b0401&wr_id=27"
         }
       ]
     },
