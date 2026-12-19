@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 19:42:23 KST",
+  "updated_at": "2026-12-19 19:02:56 KST",
   "centers": {
     "시립성북노인종합복지관": {
       "name": "시립성북노인종합복지관",
@@ -2118,6 +2118,16 @@
           "url": "http://www.eunchon.or.kr/bbs/board.php?bo_table=talent&wr_id=125"
         },
         {
+          "category": "생활지원사",
+          "title": "[서울시동대문구재가노인복지기관] 노인맞춤돌봄서비스 생활지원사 채용 연장 공고",
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-27",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "2027-01-01",
+          "url": "http://www.eunchon.or.kr/bbs/board.php?bo_table=talent&wr_id=165"
+        },
+        {
           "category": "기타",
           "title": "[은천요양원] 조리원(조리사) 구인합니다.",
           "start_date": "2026-04-14",
@@ -2666,6 +2676,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://www.ydscenter.org/sub_4/4_1.php?mode=view&number=4170&page=1&b_name=notice"
+        },
+        {
+          "category": "기타",
+          "title": "용답동노인복지관 2026년 우쿨렐레 강사 모집",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "http://www.ydscenter.org/sub_4/4_1.php?mode=view&number=4187&page=1&b_name=notice"
         }
       ]
     },
@@ -6628,16 +6648,6 @@
           "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14921"
         },
         {
-          "category": "생활지원사",
-          "title": "광진데이케어센터 직원(사회복지사) 채용",
-          "start_date": "2026-08-03",
-          "end_date": "2026-08-21",
-          "doc_result_date": "2026-08-24",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14894"
-        },
-        {
           "category": "기타",
           "title": "광진데이케어센터 직원(사회복지사) 최종 합격 안내",
           "start_date": "",
@@ -6656,26 +6666,6 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14838"
-        },
-        {
-          "category": "기타",
-          "title": "(긴급) 광진데이케어센터 직원(운전원) 채용",
-          "start_date": "2026-06-15",
-          "end_date": "2026-06-23",
-          "doc_result_date": "2026-06-24",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14835"
-        },
-        {
-          "category": "기타",
-          "title": "(긴급) 광진데이케어센터 직원(사회복지사) 채용",
-          "start_date": "2026-06-09",
-          "end_date": "2026-06-17",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14819"
         },
         {
           "category": "기타",
@@ -6709,16 +6699,6 @@
         },
         {
           "category": "기타",
-          "title": "(긴급 재공고) 광진데이케어센터 직원(사회복지사) 채용",
-          "start_date": "2026-03-19",
-          "end_date": "2026-03-26",
-          "doc_result_date": "2026-03-27",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14670"
-        },
-        {
-          "category": "기타",
           "title": "광진데이케어센터 직원(사회복지사) 1차 서류 전형 합격자 안내",
           "start_date": "",
           "end_date": "",
@@ -6726,26 +6706,6 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14668"
-        },
-        {
-          "category": "기타",
-          "title": "(긴급) 광진데이케어센터 직원(사회복지사) 채용",
-          "start_date": "2026-03-09",
-          "end_date": "2026-03-17",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14665"
-        },
-        {
-          "category": "기타",
-          "title": "사회재활프로그램(인지기능지원서비스) 토탈공예 신규 강사 채용",
-          "start_date": "2025-12-16",
-          "end_date": "2025-12-31",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14580"
         },
         {
           "category": "기타",
@@ -6769,16 +6729,6 @@
         },
         {
           "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 직원(요양보호사) 채용",
-          "start_date": "2025-07-23",
-          "end_date": "2025-08-07",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14381"
-        },
-        {
-          "category": "기타",
           "title": "광진데이케어센터 직원(요양보호사-주간) 채용 최종 합격자 공지",
           "start_date": "",
           "end_date": "",
@@ -6799,16 +6749,6 @@
         },
         {
           "category": "기타",
-          "title": "광진데이케어센터 주간 요양보호사 모집",
-          "start_date": "2025-01-20",
-          "end_date": "2025-02-05",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=14124"
-        },
-        {
-          "category": "기타",
           "title": "광진데이케어센터 직원(조리원) 채용 최종 합격자 공지",
           "start_date": "",
           "end_date": "",
@@ -6819,26 +6759,6 @@
         },
         {
           "category": "기타",
-          "title": "(긴급) 광진데이케어센터 직원(조리원) 채용",
-          "start_date": "2024-10-16",
-          "end_date": "2024-10-23",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=13992"
-        },
-        {
-          "category": "기타",
-          "title": "광진데이케어센터 직원(조리원) 채용",
-          "start_date": "2024-09-30",
-          "end_date": "2024-10-15",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=13975"
-        },
-        {
-          "category": "기타",
           "title": "광진데이케어센터 직원(조리원) 채용 최종 합격자 공지",
           "start_date": "",
           "end_date": "",
@@ -6846,16 +6766,6 @@
           "final_result_date": "2024-06-21",
           "join_date": "",
           "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=13867"
-        },
-        {
-          "category": "기타",
-          "title": "(긴급) 광진데이케어센터 직원(조리원) 채용",
-          "start_date": "2024-06-12",
-          "end_date": "2024-06-20",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=13863"
         },
         {
           "category": "기타",
@@ -6879,16 +6789,6 @@
         },
         {
           "category": "기타",
-          "title": "사회재활프로그램(인지기능지원서비스) 음악치료 신규 강사 채용 공고",
-          "start_date": "2024-05-21",
-          "end_date": "2024-05-28",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=13830"
-        },
-        {
-          "category": "기타",
           "title": "광진데이케어센터 직원(요양보호사) 채용 최종 합격자 공지",
           "start_date": "",
           "end_date": "",
@@ -6899,16 +6799,6 @@
         },
         {
           "category": "기타",
-          "title": "광진데이케어센터 웃음치료 강사 모집",
-          "start_date": "2023-06-15",
-          "end_date": "2023-06-30",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=13530"
-        },
-        {
-          "category": "기타",
           "title": "광진데이케어센터 웃음치료 강사 채용(긴급) 결과 안내",
           "start_date": "",
           "end_date": "",
@@ -6916,16 +6806,6 @@
           "final_result_date": "2023-04-24",
           "join_date": "",
           "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=13463"
-        },
-        {
-          "category": "기타",
-          "title": "광진데이케어센터 웃음치료 강사 모집(긴급)",
-          "start_date": "2023-04-10",
-          "end_date": "2023-04-17",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=13450"
         },
         {
           "category": "기타",
@@ -7029,16 +6909,6 @@
         },
         {
           "category": "기타",
-          "title": "광진데이케어센터 직원(사회복지사) 모집",
-          "start_date": "2021-10-18",
-          "end_date": "2021-11-02",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=12900"
-        },
-        {
-          "category": "기타",
           "title": "광진데이케어센터 사무국장 채용 최종 합격자 공지",
           "start_date": "",
           "end_date": "",
@@ -7056,16 +6926,6 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=12858"
-        },
-        {
-          "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 사무국장 모집",
-          "start_date": "2021-08-10",
-          "end_date": "2021-08-24",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=12839"
         },
         {
           "category": "기타",
@@ -7089,16 +6949,6 @@
         },
         {
           "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 야간 요양보호사 모집",
-          "start_date": "2021-04-12",
-          "end_date": "2021-04-27",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=12656"
-        },
-        {
-          "category": "기타",
           "title": "광진데이케어센터 요양보호사 긴급 채용 최종 합격자 공지",
           "start_date": "",
           "end_date": "",
@@ -7116,16 +6966,6 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=12567"
-        },
-        {
-          "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 요양보호사 긴급 채용",
-          "start_date": "2021-01-19",
-          "end_date": "2021-01-26",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=12529"
         },
         {
           "category": "기타",
@@ -7169,16 +7009,6 @@
         },
         {
           "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 요양보호사 모집",
-          "start_date": "2020-12-03",
-          "end_date": "2020-12-18",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=12494"
-        },
-        {
-          "category": "기타",
           "title": "광진데이케어센터 간호조무사 채용 1차 서류전형 합격자 안내",
           "start_date": "",
           "end_date": "",
@@ -7186,26 +7016,6 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=2172"
-        },
-        {
-          "category": "기타",
-          "title": "(긴급)광진데이케어센터 직원(야간 간호조무사) 모집",
-          "start_date": "2019-07-05",
-          "end_date": "2019-07-11",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=2152"
-        },
-        {
-          "category": "기타",
-          "title": "광진데이케어센터 직원(사회복지사) 모집",
-          "start_date": "2019-07-03",
-          "end_date": "2019-07-19",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=2143"
         },
         {
           "category": "기타",
@@ -7229,16 +7039,6 @@
         },
         {
           "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 직원(야간 요양보호사)모집",
-          "start_date": "2017-07-25",
-          "end_date": "2017-08-09",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=1477"
-        },
-        {
-          "category": "기타",
           "title": "광진노인종합복지관 병설 광진데이케어센터 요양보호사 모집(긴급)",
           "start_date": "",
           "end_date": "",
@@ -7246,96 +7046,6 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=1348"
-        },
-        {
-          "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 직원(요양보호사)모집-긴급",
-          "start_date": "2017-02-22",
-          "end_date": "2017-02-28",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=1331"
-        },
-        {
-          "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 직원(조리원, 운전기사) 모집",
-          "start_date": "2016-12-06",
-          "end_date": "2016-12-22",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=1288"
-        },
-        {
-          "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 요양보호사 모집",
-          "start_date": "2016-08-01",
-          "end_date": "2016-08-14",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=1157"
-        },
-        {
-          "category": "기타",
-          "title": "(긴급)광진노인종합복지관 병설 광진데이케어센터 직원(요양보호사)모집",
-          "start_date": "2016-01-11",
-          "end_date": "2016-01-17",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=997"
-        },
-        {
-          "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 직원(요양보호사)모집",
-          "start_date": "2015-08-27",
-          "end_date": "2015-09-10",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=923"
-        },
-        {
-          "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 직원(사회복지사) 모집",
-          "start_date": "2014-09-23",
-          "end_date": "2014-10-06",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=594"
-        },
-        {
-          "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 직원(요양보호사) 모집",
-          "start_date": "2014-09-11",
-          "end_date": "2014-09-24",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=579"
-        },
-        {
-          "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 직원 모집",
-          "start_date": "2014-07-14",
-          "end_date": "2014-07-27",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=490"
-        },
-        {
-          "category": "기타",
-          "title": "광진노인종합복지관 병설 광진데이케어센터 직원(요양보호사)모집",
-          "start_date": "2014-02-11",
-          "end_date": "2014-02-25",
-          "doc_result_date": "",
-          "final_result_date": "",
-          "join_date": "",
-          "url": "http://www.gjdaycare.or.kr/board1/board01/?method=view&no=317"
         }
       ]
     },
@@ -9090,7 +8800,7 @@
         },
         {
           "category": "기타",
-          "title": "2026년 붓다마을 요양원 사회복지사 채용공고 법인산하 2026-10-07 조회 131",
+          "title": "2026년 붓다마을 요양원 사회복지사 채용공고 법인산하 2026-10-07 조회 133",
           "start_date": "2026-10-07",
           "end_date": "2026-10-21",
           "doc_result_date": "",
@@ -9100,7 +8810,7 @@
         },
         {
           "category": "기타",
-          "title": "2026년 붓다마을 요양원 간호사(팀장급) 채용공고 법인산하 2026-09-03 조회 103",
+          "title": "2026년 붓다마을 요양원 간호사(팀장급) 채용공고 법인산하 2026-09-03 조회 104",
           "start_date": "2026-09-03",
           "end_date": "2026-09-17",
           "doc_result_date": "",
@@ -9110,7 +8820,7 @@
         },
         {
           "category": "기타",
-          "title": "2026년 붓다마을 요양원 사회복지사 채용공고 법인산하 2026-09-01 조회 120",
+          "title": "2026년 붓다마을 요양원 사회복지사 채용공고 법인산하 2026-09-01 조회 122",
           "start_date": "2026-09-02",
           "end_date": "2026-09-16",
           "doc_result_date": "",
@@ -9120,7 +8830,7 @@
         },
         {
           "category": "기타",
-          "title": "2026년 붓다마을 요양원 구내식당 조리원 채용공고(긴급) 법인산하 2026-08-12 조회 96",
+          "title": "2026년 붓다마을 요양원 구내식당 조리원 채용공고(긴급) 법인산하 2026-08-12 조회 97",
           "start_date": "2026-08-12",
           "end_date": "2026-08-19",
           "doc_result_date": "",
@@ -9618,7 +9328,18 @@
       "type": "재가노인복지시설",
       "homepage": "https://seoulnoin.or.kr/",
       "address": "서울특별시 은평구",
-      "jobs": []
+      "jobs": [
+        {
+          "category": "기타",
+          "title": "서울노인복지센터 직원 채용 공고(사회복지사, 상담센터 상담사)",
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-11",
+          "doc_result_date": "2026-12-15",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://seoulnoin.or.kr/intro/employment_View.asp?recruit_idx=44"
+        }
+      ]
     },
     "서울주간보호센터": {
       "name": "서울주간보호센터",
@@ -10218,6 +9939,16 @@
           "final_result_date": "",
           "join_date": "",
           "url": "http://wmind.org/sub.php?id=notice&mode=view&menukey=26&idx=514&page=1"
+        },
+        {
+          "category": "기타",
+          "title": "(긴급) 열린마음하나 장애인공동생활가정(여) 사회재활교사 채용공고",
+          "start_date": "2026-12-17",
+          "end_date": "2026-12-30",
+          "doc_result_date": "2026-12-30",
+          "final_result_date": "",
+          "join_date": "2027-01-01",
+          "url": "http://wmind.org/sub.php?id=notice&mode=view&menukey=26&idx=530&page=1"
         },
         {
           "category": "기타",
@@ -13454,7 +13185,18 @@
       "type": "재가노인복지시설",
       "homepage": "https://www.elimtown.kr/",
       "address": "서울특별시 송파구",
-      "jobs": []
+      "jobs": [
+        {
+          "category": "기타",
+          "title": "2021년 11월 18일 요양보호사 직무교육과 법정의무교육",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://www.elimtown.kr/bbs/board.php?bo_table=notice&wr_id=2"
+        }
+      ]
     },
     "엘스방문요양센터": {
       "name": "엘스방문요양센터",
@@ -16661,6 +16403,26 @@
           "final_result_date": "2026-12-18",
           "join_date": "",
           "url": "https://www.naju.go.kr/www/administration/notice/recruit_news_new?idx=42968&mode=view&start_date=2025-12-18&finish_date=2026-12-18"
+        },
+        {
+          "category": "기타",
+          "title": "2027년 찾아가는 돌봄교실 기간제 근로자 채용 재공고",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "",
+          "join_date": "",
+          "url": "https://www.naju.go.kr/www/administration/notice/recruit_news_new?idx=43000&mode=view&start_date=2025-12-19&finish_date=2026-12-19"
+        },
+        {
+          "category": "기타",
+          "title": "2027년 지역사회중심재활사업 기간제근로자 채용 최종합격자 공고..",
+          "start_date": "",
+          "end_date": "",
+          "doc_result_date": "",
+          "final_result_date": "2026-12-18",
+          "join_date": "",
+          "url": "https://www.naju.go.kr/www/administration/notice/recruit_news_new?idx=42968&mode=view&start_date=2025-12-19&finish_date=2026-12-19"
         }
       ]
     },
