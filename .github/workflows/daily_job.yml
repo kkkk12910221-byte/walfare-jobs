@@ -1,8 +1,9 @@
-name: Daily Senior Welfare Job Alert
+name: Weekly Senior Welfare Job Alert
 
 on:
   schedule:
-    - cron: '0 9 * * *'
+    # UTC 09:00 = 한국시간(KST) 18:00 (2=화요일, 4=목요일)
+    - cron: '0 9 * * 2,4'
   workflow_dispatch:
 
 permissions:

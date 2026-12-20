@@ -157,16 +157,9 @@ def crawl_center(center):
     unique = list({p["url"]: p for p in found}.values())
     return center["name"], unique
 
-def send_email(new_items):
-    if not (GMAIL_USER and GMAIL_APP_PASSWORD and new_items):
-        return
-    msg = MIMEMultipart("alternative")
-    msg["Subject"] = f"[노인복지 채용알림] {TODAY_STR} 신규 공고 {len(new_items)}건"
-    msg["From"] = GMAIL_USER
-    msg["To"] = RECEIVER_EMAIL
-
+def build_table_rows(items):
     rows = ""
-    for item in new_items:
+    for item in items:
         badge_color = "#1d4ed8" if item["category"] == "생활지원사" else "#475569"
         rows += f"""
         <tr>
@@ -178,20 +171,55 @@ def send_email(new_items):
             <td style="border:1px solid #ddd;padding:8px;">{item['join_date']}</td>
         </tr>
         """
+    return rows
+
+def send_email(new_items):
+    if not (GMAIL_USER and GMAIL_APP_PASSWORD and new_items):
+        return
+
+    main_items = [i for i in new_items if i.get("category") == "생활지원사"]
+    etc_items = [i for i in new_items if i.get("category") != "생활지원사"]
+    main_count = len(main_items)
+
+    msg = MIMEMultipart("alternative")
+    msg["Subject"] = f"[노인복지 채용알림] {TODAY_STR} 신규 공고 {main_count}건"
+    msg["From"] = GMAIL_USER
+    msg["To"] = RECEIVER_EMAIL
+
+    table_header = """
+    <table style="border-collapse:collapse;width:100%;font-size:13px;margin-top:8px;">
+        <thead><tr style="background:#f1f5f9;">
+            <th style="border:1px solid #ddd;padding:8px;">분류</th>
+            <th style="border:1px solid #ddd;padding:8px;">기관명 (위치)</th>
+            <th style="border:1px solid #ddd;padding:8px;">공고 제목</th>
+            <th style="border:1px solid #ddd;padding:8px;">접수기간</th>
+            <th style="border:1px solid #ddd;padding:8px;">발표일</th>
+            <th style="border:1px solid #ddd;padding:8px;">입사일</th>
+        </tr></thead>
+        <tbody>
+    """
+
+    main_section = ""
+    if main_items:
+        main_section = f"<h4 style='margin:16px 0 4px;color:#1d4ed8;'>📌 생활지원사 ({len(main_items)}건)</h4>" + table_header + build_table_rows(main_items) + "</tbody></table>"
+    else:
+        main_section = "<h4 style='margin:16px 0 4px;color:#1d4ed8;'>📌 생활지원사 (0건)</h4><p style='font-size:13px;color:#64748b;'>신규 생활지원사 채용공고가 없습니다.</p>"
+
+    etc_section = ""
+    if etc_items:
+        # <details> 기본 접기 상태 (애플 메일 등 지원 클라이언트에서는 접힘, Gmail 등 미지원 환경에서는 펼쳐짐)
+        etc_section = f"""
+        <details style="margin-top:20px;border:1px solid #e2e8f0;border-radius:6px;padding:10px;background:#f8fafc;">
+            <summary style="font-weight:bold;color:#475569;cursor:pointer;font-size:14px;">📂 기타 직종 ({len(etc_items)}건) - 클릭하여 펼치기/접기</summary>
+            {table_header}{build_table_rows(etc_items)}</tbody></table>
+        </details>
+        """
+
     html = f"""
-    <html><body style="font-family:sans-serif;">
-        <h3>📅 {TODAY_STR} 신규 노인복지 채용공고 알림 ({len(new_items)}건)</h3>
-        <table style="border-collapse:collapse;width:100%;font-size:13px;">
-            <thead><tr style="background:#f1f5f9;">
-                <th style="border:1px solid #ddd;padding:8px;">분류</th>
-                <th style="border:1px solid #ddd;padding:8px;">기관명 (위치)</th>
-                <th style="border:1px solid #ddd;padding:8px;">공고 제목</th>
-                <th style="border:1px solid #ddd;padding:8px;">접수기간</th>
-                <th style="border:1px solid #ddd;padding:8px;">발표일</th>
-                <th style="border:1px solid #ddd;padding:8px;">입사일</th>
-            </tr></thead>
-            <tbody>{rows}</tbody>
-        </table>
+    <html><body style="font-family:sans-serif;color:#1e293b;">
+        <h3>📅 {TODAY_STR} 신규 노인복지 채용공고 알림 (생활지원사 {main_count}건)</h3>
+        {main_section}
+        {etc_section}
     </body></html>
     """
     msg.attach(MIMEText(html, "html"))
@@ -199,9 +227,9 @@ def send_email(new_items):
         with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
             server.login(GMAIL_USER, GMAIL_APP_PASSWORD)
             server.sendmail(GMAIL_USER, RECEIVER_EMAIL, msg.as_string())
-        print(f"✅ 이메일 발송 완료 ({len(new_items)}건)")
+        log(f"✅ 이메일 발송 완료 (생활지원사 {main_count}건 / 기타 {len(etc_items)}건)")
     except Exception as e:
-        print(f"❌ 이메일 발송 실패: {e}")
+        log(f"❌ 이메일 발송 실패: {e}")
 
 def main():
     centers = load_json("centers.json", [])
@@ -210,7 +238,7 @@ def main():
     new_notifications = []
 
     crawled_map = {}
-    active_centers = [c for c in centers if (c.get("notice_url") or c.get("homepage") or "").startswith("http")]
+    active_centers = [c for c in centers if c.get("url_ok", True) and (c.get("notice_url") or c.get("homepage") or "").startswith("http")]
     print(f"🚀 총 {len(active_centers)}개 홈페이지 병렬 수집 시작...")
 
     with ThreadPoolExecutor(max_workers=15) as executor:
