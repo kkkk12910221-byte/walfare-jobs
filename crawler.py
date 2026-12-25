@@ -1,7 +1,7 @@
 import os, json, time, smtplib, requests
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
@@ -18,11 +18,22 @@ GMAIL_APP_PASSWORD = os.environ.get("GMAIL_APP_PASSWORD")
 RECEIVER_EMAIL = os.environ.get("RECEIVER_EMAIL", GMAIL_USER)
 
 client = genai.Client(api_key=GEMINI_API_KEY) if GEMINI_API_KEY else None
-HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"}
 
-# 실제 채용공고 제목에 주로 쓰이는 핵심 키워드만 선별 (불필요한 안내 메뉴 오탐 방지)
-SEARCH_KEYWORDS = ["생활지원사", "채용", "구인", "모집", "요양보호사", "사회복지사", "간호조무사", "전담사회복지사"]
-IGNORE_TITLE_WORDS = ["등급신청", "비용안내", "이용안내", "절차안내", "교육안내", "자원봉사", "후원", "입찰", "시설소개", "오시는길"]
+# 403 차단 우회를 위한 일반 크롬 브라우저 전체 헤더
+BROWSER_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+    "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Connection": "keep-alive",
+    "Upgrade-Insecure-Requests": "1",
+}
+
+SEARCH_KEYWORDS = ["생활지원사", "사회복지사", "전담사회복지사", "노인맞춤돌봄", "맞춤돌봄", "채용", "구인", "모집"]
+BOARD_MENU_KEYWORDS = ["채용정보", "채용공고", "채용안내", "인재채용", "구인공고", "직원채용", "알림마당", "소통공간", "공지사항"]
+IGNORE_TITLE_WORDS = ["등급신청", "비용안내", "이용안내", "절차안내", "교육안내", "자원봉사", "후원", "입찰", "시설소개", "오시는길", "개인정보", "이메일무단", "로그인", "회원가입", "기업특강"]
+IGNORE_URL_WORDS = ["login", "join", "member", "mypage", "rss", "sitemap", "privacy", "policy", "intro", "about", "map", "location"]
+
+MAX_AI_CALLS_PER_RUN = 40
 
 class JobInfo(BaseModel):
     is_relevant_job: bool
@@ -32,6 +43,9 @@ class JobInfo(BaseModel):
     doc_result_date: str
     final_result_date: str
     join_date: str
+
+def log(msg):
+    print(msg, flush=True)
 
 def load_json(filepath, default):
     if os.path.exists(filepath):
@@ -52,6 +66,23 @@ def is_past_date(date_str, offset_days=0):
     except ValueError:
         return False
 
+def fetch_page(url, timeout=8):
+    session = requests.Session()
+    parsed = urlparse(url)
+    base_url = f"{parsed.scheme}://{parsed.netloc}/"
+    headers = dict(BROWSER_HEADERS)
+    headers["Referer"] = base_url
+
+    # 1차 시도: 기본 브라우저 헤더
+    res = session.get(url, headers=headers, timeout=timeout)
+    # 403 차단 시 메인 페이지 먼저 방문해 쿠키를 받은 뒤 재시도
+    if res.status_code == 403:
+        session.get(base_url, headers=headers, timeout=timeout)
+        time.sleep(0.5)
+        res = session.get(url, headers=headers, timeout=timeout)
+    res.encoding = res.apparent_encoding
+    return res
+
 def analyze_post_with_ai(title, post_url):
     fallback_cat = "생활지원사" if "생활지원사" in title else "기타"
     empty = {
@@ -64,19 +95,20 @@ def analyze_post_with_ai(title, post_url):
         return empty
 
     try:
-        res = requests.get(post_url, headers=HEADERS, timeout=8)
-        res.encoding = res.apparent_encoding
+        res = fetch_page(post_url, timeout=8)
         soup = BeautifulSoup(res.text, "html.parser")
         for tag in soup(["script", "style", "nav", "header", "footer"]):
             tag.decompose()
-        body_text = soup.get_text(separator="\n", strip=True)[:4500]
+        body_text = soup.get_text(separator="\n", strip=True)[:4000]
     except Exception:
         return empty
 
     prompt = f"""
-    다음은 노인복지시설 홈페이지 게시글('{title}')의 본문과 이미지입니다.
-    1. is_relevant_job: 노인복지 관련 인력 채용(생활지원사, 요양보호사, 사회복지사, 간호조무사, 방문요양, 돌봄인력, 조리원, 운전원 등) 공고면 true, 단순 행사/입찰/교육/홍보/이용안내글이면 false.
-    2. category: '생활지원사'(또는 전담사회복지사) 채용이면 "생활지원사", 그 외 요양보호사 등 유사·기타 직종 채용이면 "기타".
+    다음은 노인복지시설/종합사회복지관 홈페이지 게시글('{title}')의 본문과 이미지입니다.
+    1. is_relevant_job: 인력 채용(생활지원사, 사회복지사, 전담사회복지사, 요양보호사, 간호조무사, 방문요양, 돌봄인력, 조리원, 운전원 등) 공고나 합격자 발표글이면 true, 단순 행사/특강/입찰/교육/홍보/이용안내/게시판메뉴제목이면 false.
+    2. category:
+       - '생활지원사' 채용(또는 생활지원사 합격자 발표)이면 반드시 "생활지원사"
+       - '사회복지사', '전담사회복지사' 및 그 외 직종 채용(또는 발표)이면 반드시 "기타"
     3. 아래 5개 일정을 'YYYY-MM-DD' 형식으로 추출하되, 본문이나 이미지에서 명확히 확인되지 않는 항목은 추측하지 말고 반드시 빈 문자열("")로 반환하세요. (연도 생략 시 {datetime.now(KST).year}년 적용)
        - start_date: 채용공고 시작일
        - end_date: 채용공고 마감일
@@ -90,14 +122,14 @@ def analyze_post_with_ai(title, post_url):
     contents = [prompt]
     img_count = 0
     for img in soup.find_all("img"):
-        if img_count >= 2:
+        if img_count >= 1:
             break
         src = img.get("src")
-        if not src or any(s in src.lower() for s in ["icon", "logo", "btn", "blank", "common"]):
+        if not src or any(s in src.lower() for s in ["icon", "logo", "btn", "blank", "common", "banner"]):
             continue
         try:
-            img_res = requests.get(urljoin(post_url, src), headers=HEADERS, timeout=6)
-            if img_res.status_code == 200 and len(img_res.content) > 15000:
+            img_res = requests.get(urljoin(post_url, src), headers=BROWSER_HEADERS, timeout=5)
+            if img_res.status_code == 200 and len(img_res.content) > 20000:
                 mime = img_res.headers.get("Content-Type", "image/jpeg").split(";")[0]
                 if mime in ["image/jpeg", "image/png", "image/webp"]:
                     contents.append(types.Part.from_bytes(data=img_res.content, mime_type=mime))
@@ -105,10 +137,9 @@ def analyze_post_with_ai(title, post_url):
         except Exception:
             continue
 
-    # 무료 티어 분당 15회 한도 준수 + 429/503 일시 오류 시 자동 대기 후 재시도
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            time.sleep(4.5)  # 분당 최대 ~13회로 안전하게 속도 조절
+            time.sleep(4.2)
             response = client.models.generate_content(
                 model="gemini-3.5-flash-lite",
                 contents=contents,
@@ -122,39 +153,69 @@ def analyze_post_with_ai(title, post_url):
         except Exception as e:
             err_str = str(e)
             if "429" in err_str:
-                print(f"⏳ 분당 호출 한도 대기 (45초 후 재시도): {title[:20]}...")
-                time.sleep(45)
+                log(f"⏳ 분당 호출 한도 대기 (30초): {title[:20]}...")
+                time.sleep(30)
             elif "503" in err_str:
-                print(f"⏳ 구글 서버 일시 혼잡 대기 (15초 후 재시도): {title[:20]}...")
-                time.sleep(15)
+                log(f"⏳ 서버 일시 혼잡 대기 (10초): {title[:20]}...")
+                time.sleep(10)
             else:
-                print(f"[AI 분석 건너뜀] {post_url}: {e}")
+                log(f"[AI 분석 건너뜀] {title[:25]}: {e}")
                 break
 
     return empty
 
-def crawl_center(center):
-    target_url = center.get("notice_url") or center.get("homepage")
-    if not target_url or not target_url.startswith("http"):
-        return center["name"], []
-    found = []
+def extract_posts_from_page(url, base_domain):
+    posts, board_links = [], []
     try:
-        res = requests.get(target_url, headers=HEADERS, timeout=6)
-        res.encoding = res.apparent_encoding
+        res = fetch_page(url, timeout=8)
+        if res.status_code >= 400:
+            log(f"⚠️ 접속 제한 ({res.status_code}): {url}")
+            return posts, board_links
         soup = BeautifulSoup(res.text, "html.parser")
         for a in soup.find_all("a", href=True):
             title = a.get_text(" ", strip=True)
-            if len(title) < 5 or len(title) > 100:
+            clean_title = title.replace(" ", "")
+            post_url = urljoin(url, a["href"])
+            lower_url = post_url.lower()
+
+            if not post_url.startswith("http") or "/guide/" in lower_url:
                 continue
-            if any(bad in title.replace(" ", "") for bad in IGNORE_TITLE_WORDS):
+            if urlparse(post_url).netloc != base_domain:
+                continue
+            if any(bad_u in lower_url for bad_u in IGNORE_URL_WORDS):
+                continue
+
+            if any(menu == clean_title or (len(clean_title) <= 8 and menu in clean_title) for menu in BOARD_MENU_KEYWORDS):
+                board_links.append(post_url)
+                continue
+
+            if len(title) < 8 or len(title) > 90:
+                continue
+            if any(bad in clean_title for bad in IGNORE_TITLE_WORDS):
                 continue
             if any(kw in title for kw in SEARCH_KEYWORDS):
-                post_url = urljoin(target_url, a["href"])
-                if post_url.startswith("http") and "/guide/" not in post_url:
-                    found.append({"title": title, "url": post_url})
-    except Exception:
-        pass
-    unique = list({p["url"]: p for p in found}.values())
+                posts.append({"title": title, "url": post_url})
+    except Exception as e:
+        log(f"⚠️ 접속 오류: {url} ({e})")
+    return posts, list(dict.fromkeys(board_links))
+
+def crawl_center(center):
+    notice_url = center.get("notice_url") or ""
+    homepage = center.get("homepage") or ""
+    target_url = notice_url if notice_url.startswith("http") else homepage
+    if not target_url.startswith("http"):
+        return center["name"], []
+
+    base_domain = urlparse(target_url).netloc
+    found, board_links = extract_posts_from_page(target_url, base_domain)
+
+    if notice_url == homepage or not notice_url:
+        for b_url in board_links[:2]:
+            if b_url != target_url:
+                sub_posts, _ = extract_posts_from_page(b_url, base_domain)
+                found.extend(sub_posts)
+
+    unique = list({p["url"]: p for p in found}.values())[:10]
     return center["name"], unique
 
 def build_table_rows(items):
@@ -199,25 +260,23 @@ def send_email(new_items):
         <tbody>
     """
 
-    main_section = ""
     if main_items:
-        main_section = f"<h4 style='margin:16px 0 4px;color:#1d4ed8;'>📌 생활지원사 ({len(main_items)}건)</h4>" + table_header + build_table_rows(main_items) + "</tbody></table>"
+        main_section = f"<h4 style='margin:16px 0 4px;color:#1d4ed8;'>📌 생활지원사 ({main_count}건)</h4>" + table_header + build_table_rows(main_items) + "</tbody></table>"
     else:
         main_section = "<h4 style='margin:16px 0 4px;color:#1d4ed8;'>📌 생활지원사 (0건)</h4><p style='font-size:13px;color:#64748b;'>신규 생활지원사 채용공고가 없습니다.</p>"
 
     etc_section = ""
     if etc_items:
-        # <details> 기본 접기 상태 (애플 메일 등 지원 클라이언트에서는 접힘, Gmail 등 미지원 환경에서는 펼쳐짐)
         etc_section = f"""
         <details style="margin-top:20px;border:1px solid #e2e8f0;border-radius:6px;padding:10px;background:#f8fafc;">
-            <summary style="font-weight:bold;color:#475569;cursor:pointer;font-size:14px;">📂 기타 직종 ({len(etc_items)}건) - 클릭하여 펼치기/접기</summary>
+            <summary style="font-weight:bold;color:#475569;cursor:pointer;font-size:14px;">📂 기타 직종 - 사회복지사 등 ({len(etc_items)}건) - 클릭하여 펼치기/접기</summary>
             {table_header}{build_table_rows(etc_items)}</tbody></table>
         </details>
         """
 
     html = f"""
     <html><body style="font-family:sans-serif;color:#1e293b;">
-        <h3>📅 {TODAY_STR} 신규 노인복지 채용공고 알림 (생활지원사 {main_count}건)</h3>
+        <h3>📅 {TODAY_STR} 성북구 복지관 신규 채용공고 알림 (생활지원사 {main_count}건)</h3>
         {main_section}
         {etc_section}
     </body></html>
@@ -238,18 +297,20 @@ def main():
     new_notifications = []
 
     crawled_map = {}
-    active_centers = [c for c in centers if c.get("url_ok", True) and (c.get("notice_url") or c.get("homepage") or "").startswith("http")]
-    print(f"🚀 총 {len(active_centers)}개 홈페이지 병렬 수집 시작...")
+    active_centers = [c for c in centers if (c.get("notice_url") or c.get("homepage") or "").startswith("http")]
+    log(f"🚀 총 {len(active_centers)}개 성북구 복지관 스캔 시작...")
 
-    with ThreadPoolExecutor(max_workers=15) as executor:
+    with ThreadPoolExecutor(max_workers=5) as executor:
         futures = {executor.submit(crawl_center, c): c for c in active_centers}
         for future in as_completed(futures):
             c_name, posts = future.result()
             crawled_map[c_name] = posts
+            log(f" - {c_name}: 후보 {len(posts)}건 발견")
 
     total_candidates = sum(len(v) for v in crawled_map.values())
-    print(f"🔍 홈페이지 스캔 완료! 후보 게시글 {total_candidates}건 AI 분석 시작...")
+    log(f"🔍 스캔 완료! 후보 {total_candidates}건 중 최대 {MAX_AI_CALLS_PER_RUN}건 AI 분석 진행...")
 
+    ai_calls = 0
     for center in centers:
         c_name = center["name"]
         if c_name not in saved_centers:
@@ -275,6 +336,11 @@ def main():
         for post in crawled_map.get(c_name, []):
             if post["url"] in existing_urls:
                 continue
+            if ai_calls >= MAX_AI_CALLS_PER_RUN:
+                continue
+
+            ai_calls += 1
+            log(f"[{ai_calls}/{MAX_AI_CALLS_PER_RUN}] 🤖 분석 중: {c_name} - {post['title'][:30]}")
             info = analyze_post_with_ai(post["title"], post["url"])
             if not info.get("is_relevant_job", True):
                 continue
@@ -301,7 +367,7 @@ def main():
         "updated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M:%S KST"),
         "centers": saved_centers
     })
-    print(f"💾 data.json 저장 완료 (신규 공고 {len(new_notifications)}건)")
+    log(f"💾 data.json 저장 완료 (신규 공고 {len(new_notifications)}건)")
     send_email(new_notifications)
 
 if __name__ == "__main__":

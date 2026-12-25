@@ -1,9 +1,9 @@
-name: Weekly Senior Welfare Job Alert
+name: Weekly Seongbuk Job Alert
 
 on:
   schedule:
-    # UTC 09:00 = 한국시간(KST) 18:00 (2=화요일, 4=목요일)
-    - cron: '0 9 * * 2,4'
+    # UTC 09:00 = 한국시간(KST) 18:00 (3=수요일)
+    - cron: '0 9 * * 3'
   workflow_dispatch:
 
 permissions:
